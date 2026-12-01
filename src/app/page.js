@@ -91,7 +91,7 @@ const defaultProducts = [
   },
   {
     name: "Aero Kids",
-    image: "/product/aero-kids.webp",
+    image:"/aerokids2.webp",
      featured:"STANDARD",
     href: "/kids-restrooms-partitions/aero-kids",
     hardware: "Nylon Polyamide With Aluminum",
