@@ -210,7 +210,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
         <div className="grid flex-none grid-cols-1 items-start gap-5 
          xl:gap-7 mt-6">
           <div className="relative h-[500px] overflow-hidden rounded-[25px] border
-           border-white/50 bg-[#07111d] shadow-2xl sm:h-[450px] lg:h-[460px]">
+           border-white/50 bg-[#07111d] shadow-2xl sm:h-[450px] md:h-[500px]">
             <div className="absolute inset-0">
 
               <AnimatePresence mode="wait" initial={false}>
