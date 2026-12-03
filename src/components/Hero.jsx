@@ -18,39 +18,39 @@ const slides = [
     title: "Delhi Metro.",
     highlight: "Scalable Privacy & Hygiene.",
     subtitle: "THOUGHTFULLY DESIGNED FEMALE FRISKING BOOTHS AND DURABLE RESTROOM CUBICLES FOR HIGH-TRAFFIC PUBLIC SPACES.",
-    video: "/metro-map-1.mp4",
+    video: "/ryka-vid.mp4",
     mobileImage: "/metro-mobile.webp",
   },
-  {
-    title: "Indigo.",
-    highlight: "IndiGo Approved",
-    subtitle: "WE DESIGN, BUILD & INSTALL RESTROOM CUBICLES THAT PRIORITIZE USER COMFORT, HYGIENE, AND SAFETY.",
-    image: "/indigo-1 (1).webp",
-    mobileImage: "/indigi-mobile.webp",
-  },
-  {
-    title: "Architect Approved.",
-    highlight: "M3M Preferred.",
-    subtitle: "PREMIUM TOILET CUBICLES CRAFTED FOR LUXURY COMMERCIAL AND RESIDENTIAL PROJECTS.",
-    image: "/m3m-hotels-1 (1).webp",
-    mobileImage: "/m3m-mobile.webp",
-  },
-  {
-    title: "Roaring Crowds.",
-    highlight: "Restroom Calm.",
-    subtitle:
-      "RELIABLE RESTROOM SOLUTIONS DESIGNED FOR ENTERTAINMENT VENUES AND HIGH-FOOTFALL SPACES.",
-    image: "/jurasic-park (1).webp",
-    mobileImage: "/imgi_167_Jurassic-mobile.webp",
-  },
-  {
-    title: "Comfort Where It Counts.",
-    highlight: "Campus Ready.",
-    subtitle:
-      "ERGONOMIC, DURABLE AND EASY-TO-MAINTAIN CUBICLE SOLUTIONS FOR MODERN EDUCATIONAL INSTITUTIONS.",
-    image: "/school (2).webp",
-    mobileImage: "/imgi_168_kr-mangalam-mobile.webp",
-  },
+  // {
+  //   title: "Indigo.",
+  //   highlight: "IndiGo Approved",
+  //   subtitle: "WE DESIGN, BUILD & INSTALL RESTROOM CUBICLES THAT PRIORITIZE USER COMFORT, HYGIENE, AND SAFETY.",
+  //   image: "/indigo-1 (1).webp",
+  //   mobileImage: "/indigi-mobile.webp",
+  // },
+  // {
+  //   title: "Architect Approved.",
+  //   highlight: "M3M Preferred.",
+  //   subtitle: "PREMIUM TOILET CUBICLES CRAFTED FOR LUXURY COMMERCIAL AND RESIDENTIAL PROJECTS.",
+  //   image: "/m3m-hotels-1 (1).webp",
+  //   mobileImage: "/m3m-mobile.webp",
+  // },
+  // {
+  //   title: "Roaring Crowds.",
+  //   highlight: "Restroom Calm.",
+  //   subtitle:
+  //     "RELIABLE RESTROOM SOLUTIONS DESIGNED FOR ENTERTAINMENT VENUES AND HIGH-FOOTFALL SPACES.",
+  //   image: "/jurasic-park (1).webp",
+  //   mobileImage: "/imgi_167_Jurassic-mobile.webp",
+  // },
+  // {
+  //   title: "Comfort Where It Counts.",
+  //   highlight: "Campus Ready.",
+  //   subtitle:
+  //     "ERGONOMIC, DURABLE AND EASY-TO-MAINTAIN CUBICLE SOLUTIONS FOR MODERN EDUCATIONAL INSTITUTIONS.",
+  //   image: "/school (2).webp",
+  //   mobileImage: "/imgi_168_kr-mangalam-mobile.webp",
+  // },
 ];
 
 // fallback list, used only if no `products` prop is passed
@@ -225,7 +225,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                   {current === 0 ? (
                     <video
                       key={slides[0].video}
-                      src="/metro-map-1.mp4"
+                      src="/ryka-vid.mp4"
                       autoPlay
                       muted
                       loop
@@ -253,7 +253,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                 </motion.div>
               </AnimatePresence>
 
-              <div className="pointer-events-none absolute inset-0 bg-[#06111c]/40" />
+              {/* <div className="pointer-events-none absolute inset-0 bg-[#06111c]/40" /> */}
 
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/50 via-black/15 to-black/30" />
 
