@@ -1212,7 +1212,7 @@ const productData = [
  
 
   mainImage: {
-    url: "/product/imgi_18_Lil-Shine.webp",
+    url: "/newimag.webp",
     alt: "Lil-Shine Kids Restroom Cubicles Partition by Ryka",
     width: 1920,
     height: 1000

@@ -45,7 +45,7 @@ const productCategories = [
       },
       {
         name: "Lil-Shine",
-        image: "/product/imgi_18_Lil-Shine.webp",
+        image: "/newimag.webp",
         href: "/kids-restrooms-partitions/lil-shine",
       },
       {

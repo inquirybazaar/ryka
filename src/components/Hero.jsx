@@ -128,7 +128,7 @@ const ease = [0.22, 1, 0.36, 1];
 
 const getProductDetails = (product) => ({
   application: product.application || "Public Restroom",
-  series: product.featured ,
+  series: product.series || product.featured || "Standard",
   model: product.model || product.name,
   hardware: product.hardware || "Full Stainless Steel",
 });
@@ -448,12 +448,12 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                           </div>
 
                           <div
-                            className={`absolute bottom-0 left-0 right-0 flex items-center justify-between gap-2 bg-[#7f8993]/65 px-4 py-3 text-white transition-all duration-300 sm:px-5 sm:py-4 ${
+                            className={`absolute bottom-0 left-0 right-0 flex items-center justify-between gap-2 px-4 py-3 text-white transition-all duration-300 sm:px-5 sm:py-4 ${
                               isHovered ? "translate-y-full opacity-0" : "translate-y-0 opacity-100"
                             }`}
                           >
                             <h3 className="text-sm font-semibold sm:text-base lg:text-lg">
-                              {product.name}
+                             
                             </h3>
                             <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white text-[#101820]">
                               <ArrowRight size={17} />
@@ -475,7 +475,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                               </h3>
                               {product.featured && (
                                 <span className="rounded-full bg-[#4285f4] px-2 py-1 text-[8px] font-bold uppercase text-white">
-                                  Premium
+                                  {product.featured}
                                 </span>
                               )}
                             </div>

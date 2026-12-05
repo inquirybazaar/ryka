@@ -320,7 +320,7 @@ export default function WhyRyka() {
             }}
           >
             <img
-              src="/get-in-touch-5-1024x576.webp"
+              src="/imgi_6_HPL-Compact-Board.webp"
               alt="Premium Ryka washroom cubicle partitions"
               className="h-full w-full object-cover object-center"
             />

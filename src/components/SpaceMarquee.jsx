@@ -69,7 +69,7 @@ export default function WhyChooseRyka() {
 
           <h2 className="text-[38px] font-medium leading-tight tracking-[-1.5px] text-[#202020] sm:text-[48px] md:text-[64px]">
             The <span className="font-semibold text-[#026DB5]">RYKA</span>{" "}
-            Advantage.
+            Advantage
           </h2>
 
           <p className="mt-3 text-[15px] text-[#737D85] md:text-[20px]">
@@ -89,7 +89,7 @@ export default function WhyChooseRyka() {
             className="relative min-h-[380px] overflow-hidden rounded-[120px_20px_20px_20px] sm:min-h-[450px] lg:col-span-5 lg:min-h-[440px]"
           >
             <img
-              src="/gallery/silvera-3.webp"
+              src="/gallery/Cb-doorz.webp"
               alt="RYKA premium toilet cubicles"
               className="absolute inset-0 h-full w-full object-cover transition-transform duration-1000 hover:scale-105"
             />

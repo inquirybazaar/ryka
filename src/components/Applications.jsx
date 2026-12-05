@@ -49,9 +49,9 @@ const applications = [
     image: "/applications/hotels.webp",
   },
   {
-    name: "Retirement Homes",
+    name: "Old Age Homes",
     icon: Home,
-    image: "/applications/retirement.webp",
+    image: "/applications/oldage.webp",
   },
   {
     name: "Industrial Areas",
@@ -63,11 +63,11 @@ const applications = [
     icon: Plane,
     image: "/applications/airport2.webp",
   },
-  {
-    name: "Offices",
-    icon: Briefcase,
-    image: "/applications/offices.webp",
-  },
+  // {
+  //   name: "Offices",
+  //   icon: Briefcase,
+  //   image: "/applications/offices.webp",
+  // },
   {
     name: "Cinemas",
     icon: Film,

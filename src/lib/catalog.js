@@ -74,6 +74,11 @@ export function getProductByName(name) {
   return uniqueProducts.find((p) => p.productName === name);
 }
 
+/** All unique products from data.js. */
+export function getAllProducts() {
+  return uniqueProducts;
+}
+
 /** All products belonging to a category (by category name). */
 export function getProductsByCategory(categoryName) {
   return uniqueProducts.filter((p) => p.categories?.includes(categoryName));

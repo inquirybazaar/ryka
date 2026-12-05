@@ -410,8 +410,8 @@ export default function page() {
       <div className="bg-white rounded-[4px] border-t-4 border-[#169bc8] shadow-[0_12px_40px_rgba(0,0,0,0.12)] px-6 sm:px-7 py-5 sm:py-6">
 
         <h2
-          className="text-[28px] sm:text-[32px] font-semibold text-transparent leading-tight tracking-tight"
-          style={{ WebkitTextStroke: "1.5px #222222" }}
+          className="text-[28px] sm:text-[32px] font-bold text-black leading-tight tracking-tight"
+         
         >
           Get in Touch
         </h2>
