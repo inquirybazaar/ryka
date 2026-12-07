@@ -209,7 +209,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
       <div className="relative z-10 mx-auto flex min-h-screen max-w-[1800px] flex-col pb-6 pt-[90px] lg:h-full lg:min-h-0  lg:pb-5 px-0">
         <div className="grid flex-none grid-cols-1 items-start gap-5">
           <div className="relative h-[600px] overflow-hidden border
-           border-white/50 bg-[#07111d] shadow-2xl sm:h-[450px] md:h-[560px]">
+           border-white/50 bg-[#07111d] shadow-2xl sm:h-[450px] md:h-[600px]">
             <div className="absolute inset-0">
 
               {/* <AnimatePresence mode="wait" initial={false}>
@@ -223,8 +223,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                 >
                   {current === 0 ? ( */}
               <video
-                key={slides[0].video}
-                src="/hero.mp4"
+                src="/hero-banner.mp4"
                 autoPlay
                 muted
                 loop
