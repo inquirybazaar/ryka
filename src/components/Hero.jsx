@@ -513,7 +513,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                                 <Gem size={16} className="shrink-0 text-[#5d7390]" />
                                 <div>
                                   <p className="text-[8px] font-bold uppercase tracking-wider text-[#8b97a7]">Series</p>
-                                  <p className="text-[11px] font-semibold leading-tight">{details.series}</p>
+                                  <p className="text-[11px] font-semibold leading-tight">{product.featured}</p>
                                 </div>
                               </div>
                               <div className="flex items-center gap-2.5">
