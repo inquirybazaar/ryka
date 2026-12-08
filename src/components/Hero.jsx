@@ -233,7 +233,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
       </div>
 
 
-      <div className="relative z-10 mx-auto flex min-h-screen max-w-[1800px] flex-col pb-6 pt-0 lg:h-full lg:min-h-0 lg:pb-5 px-0">
+      <div className="relative z-10 mx-auto flex min-h-screen max-w-[1800px] flex-col pb-0 pt-0 lg:h-full lg:min-h-0 lg:pb-5 px-0">
         <div className="grid flex-none grid-cols-1 items-start gap-5">
           <div className="relative h-screen overflow-hidden border border-white/50 bg-[#07111d] shadow-2xl">
             <div className="absolute inset-0">
@@ -390,7 +390,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
 
         {/* BOTTOM PRODUCT CAROUSEL */}
 
-        <div className="relative mt-8 pb-2 lg:mt-auto lg:pt-8">
+        <div className="relative mt-4 pb-2 lg:mt-auto md:pt-8">
 
           {/* pause autoplay on hover / touch */}
           <div
@@ -470,7 +470,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                           </div>
 
                           <div
-                            className={`absolute bottom-0 left-0 right-0 flex items-center justify-between gap-2 px-4 py-3 text-white transition-all duration-300 sm:px-5 sm:py-4 ${isHovered ? "translate-y-full opacity-0" : "translate-y-0 opacity-100"
+                            className={`hidden md:flex absolute bottom-0 left-0 right-0  items-center justify-between gap-2 px-4 py-3 text-white transition-all duration-300 sm:px-5 sm:py-4 ${isHovered ? "translate-y-full opacity-0" : "translate-y-0 opacity-100"
                               }`}
                           >
                             <h3 className="text-sm font-semibold sm:text-base lg:text-lg">
@@ -488,7 +488,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                               opacity: isHovered ? 1 : 0,
                             }}
                             transition={{ duration: 0.35, ease }}
-                            className="absolute bottom-0 right-0 top-0 w-[58%] bg-white px-4 py-4 text-[#102a46] shadow-[-14px_0_35px_rgba(7,17,29,0.12)] sm:px-5 lg:px-6"
+                            className="hidden md:block absolute bottom-0 right-0 top-0 w-[58%] bg-white px-4 py-4 text-[#102a46] shadow-[-14px_0_35px_rgba(7,17,29,0.12)] sm:px-5 lg:px-6"
                           >
                             <div className="mb-2 flex items-start justify-between gap-2 border-b border-[#e8edf2] pb-2">
                               <h3 className="text-sm font-bold uppercase leading-tight sm:text-base ">
