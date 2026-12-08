@@ -15,8 +15,8 @@ import {
 
 const slides = [
   {
-    title: "Delhi Metro.",
-    highlight: "Scalable Privacy & Hygiene.",
+    title: "Delhi Metro Scalable",
+    highlight: "Privacy & Hygiene.",
     subtitle: "THOUGHTFULLY DESIGNED FEMALE FRISKING BOOTHS AND DURABLE RESTROOM CUBICLES FOR HIGH-TRAFFIC PUBLIC SPACES.",
     video: "/ryka-vid.mp4",
     mobileImage: "/metro-mobile.webp",
@@ -100,7 +100,7 @@ const defaultProducts = [
     name: "Lil-Shine",
     image: "/newimag.webp",
     href: "/kids-restrooms-partitions/lil-shine",
-    
+
   },
   {
     name: "Aero Kids",
@@ -192,28 +192,27 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
     <section className="relative isolate min-h-screen w-full overflow-hidden bg-[#ffffff] lg:h-full">
       <div className="absolute inset-0 -z-10">
 
-        <div
+        {/* <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
             backgroundImage:
               "url('/get-in-touch-5-1024x576.webp')",
           }}
-        />
+        /> */}
 
-        <div className="absolute inset-0 bg-white/40" />
+        <div className="absolute inset-0 bg-white/20" />
 
 
       </div>
- 
 
-      <div className="relative z-10 mx-auto flex min-h-screen max-w-[1800px] flex-col px-5 pb-6 pt-[90px] sm:px-8 lg:h-full lg:min-h-0 lg:px-10 lg:pb-5 xl:px-12">
-        <div className="grid flex-none grid-cols-1 items-start gap-5 
-         xl:gap-7 mt-6">
-          <div className="relative h-[500px] overflow-hidden rounded-[25px] border
-           border-white/50 bg-[#07111d] shadow-2xl sm:h-[450px] md:h-[500px]">
+
+      <div className="relative z-10 mx-auto flex min-h-screen max-w-[1800px] flex-col pb-6 pt-[90px] lg:h-full lg:min-h-0  lg:pb-5 px-0">
+        <div className="grid flex-none grid-cols-1 items-start gap-5">
+          <div className="relative h-[600px] overflow-hidden border
+           border-white/50 bg-[#07111d] shadow-2xl sm:h-[450px] md:h-[600px]">
             <div className="absolute inset-0">
 
-              <AnimatePresence mode="wait" initial={false}>
+              {/* <AnimatePresence mode="wait" initial={false}>
                 <motion.div
                   key={current}
                   initial={{ opacity: 0 }}
@@ -222,25 +221,24 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                   transition={{ duration: 0.6 }}
                   className="absolute inset-0"
                 >
-                  {current === 0 ? (
-                    <video
-                      key={slides[0].video}
-                      src="/ryka-vid.mp4"
-                      autoPlay
-                      muted
-                      loop
-                      playsInline
-                      preload="auto"
-                      controls={false}
-                      onError={(e) => {
-                        console.error(
-                          "Video loading error:",
-                          e.currentTarget.error
-                        );
-                      }}
-                      className="absolute inset-0 h-full w-full object-cover"
-                    />
-                  ) : (
+                  {current === 0 ? ( */}
+              <video
+                src="/hero-banner.mp4"
+                autoPlay
+                muted
+                loop
+                playsInline
+                preload="auto"
+                controls={false}
+                onError={(e) => {
+                  console.error(
+                    "Video loading error:",
+                    e.currentTarget.error
+                  );
+                }}
+                className="absolute inset-0 h-full w-full object-cover"
+              />
+              {/* ) : (
                     <Image
                       src={slides[current].image}
                       alt={slides[current].title}
@@ -251,17 +249,17 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                     />
                   )}
                 </motion.div>
-              </AnimatePresence>
+              </AnimatePresence> */}
 
               {/* <div className="pointer-events-none absolute inset-0 bg-[#06111c]/40" /> */}
 
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/50 via-black/15 to-black/30" />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/40 via-black/5 to-black/20" />
 
             </div>
 
             {/* SLIDER CONTENT */}
 
-            <div className="absolute inset-0 z-10 flex items-center justify-center pl-[65px] pr-10 text-center sm:pl-20 sm:pr-16">
+            <div className="absolute inset-0 z-10 flex items-center justify-center px-4 text-center sm:px-10 md:px-16">
 
               <AnimatePresence mode="wait">
 
@@ -286,20 +284,20 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                     duration: 0.7,
                     ease,
                   }}
-                  className="max-w-[1000px]"
+                  className="w-full max-w-[1000px] min-w-0 px-4 sm:px-6"
                 >
 
                   <h1 className="mb-4 text-3xl font-Poppins font-[500] leading-tight text-white sm:text-4xl md:text-5xl lg:text-[48px] xl:text-[58px]">
 
                     {slides[current].title}{" "}
-
+                    <br />
                     <span className="text-white">
                       {slides[current].highlight}
                     </span>
 
                   </h1>
 
-                  <p className="mx-auto max-w-[900px] text-[11px] font-medium leading-[1.9] tracking-[1.2px] text-white/90 sm:text-xs md:text-sm">
+                  <p className="mx-auto w-full max-w-[750px] px-3 text-[10px] font-medium leading-relaxed tracking-[1px] text-white/90 sm:px-4 sm:text-xs sm:leading-[1.9] md:text-sm md:tracking-[1.2px]">
                     {slides[current].subtitle}
                   </p>
 
@@ -318,18 +316,17 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
 
             {/* RIGHT SLIDER INDICATORS */}
 
-            <div className="absolute right-5 top-1/2 z-20 flex -translate-y-1/2 flex-col items-center gap-6">
+            {/* <div className="absolute right-5 top-1/2 z-20 flex -translate-y-1/2 flex-col items-center gap-6">
 
               {slides.map((slide, index) => (
                 <button
                   key={index}
                   onClick={() => setCurrent(index)}
                   aria-label={`Go to slide ${index + 1}`}
-                  className={`rounded-full border transition-all duration-300 ${
-                    current === index
-                      ? "h-9 w-9 border-white bg-white/10"
-                      : "h-2 w-2 border-white/50 bg-white"
-                  }`}
+                  className={`rounded-full border transition-all duration-300 ${current === index
+                    ? "h-9 w-9 border-white bg-white/10"
+                    : "h-2 w-2 border-white/50 bg-white"
+                    }`}
                 >
                   {current === index && (
                     <span className="mx-auto block h-2 w-2 rounded-full bg-white" />
@@ -337,32 +334,31 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                 </button>
               ))}
 
-            </div>
+            </div> */}
 
             {/* BOTTOM SLIDE PROGRESS */}
 
-            <div className="absolute bottom-6 left-1/2 z-20 flex -translate-x-1/2 gap-2 sm:left-24 sm:translate-x-0">
+            {/* <div className="absolute bottom-6 left-1/2 z-20 flex -translate-x-1/2 gap-2 sm:left-24 sm:translate-x-0">
 
               {slides.map((slide, index) => (
                 <button
                   key={index}
                   onClick={() => setCurrent(index)}
                   aria-label={`Go to slide ${index + 1}`}
-                  className={`h-[7px] rounded-full transition-all duration-500 ${
-                    current === index
-                      ? "w-12 bg-black"
-                      : "w-8 bg-white/50 hover:bg-white"
-                  }`}
+                  className={`h-[7px] rounded-full transition-all duration-500 ${current === index
+                    ? "w-12 bg-black"
+                    : "w-8 bg-white/50 hover:bg-white"
+                    }`}
                 />
               ))}
 
-            </div>
+            </div> */}
 
           </div>
 
           {/* RYKA INFORMATION CARD */}
 
-         
+
 
         </div>
 
@@ -410,7 +406,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                   ease,
                 }}
               >
-              
+
 
                 {products.map((product, index) => {
                   const details = getProductDetails(product);
@@ -448,12 +444,11 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                           </div>
 
                           <div
-                            className={`absolute bottom-0 left-0 right-0 flex items-center justify-between gap-2 px-4 py-3 text-white transition-all duration-300 sm:px-5 sm:py-4 ${
-                              isHovered ? "translate-y-full opacity-0" : "translate-y-0 opacity-100"
-                            }`}
+                            className={`absolute bottom-0 left-0 right-0 flex items-center justify-between gap-2 px-4 py-3 text-white transition-all duration-300 sm:px-5 sm:py-4 ${isHovered ? "translate-y-full opacity-0" : "translate-y-0 opacity-100"
+                              }`}
                           >
                             <h3 className="text-sm font-semibold sm:text-base lg:text-lg">
-                             
+
                             </h3>
                             <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white text-[#101820]">
                               <ArrowRight size={17} />
@@ -555,11 +550,10 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                 key={index}
                 onClick={() => setProductStart(index)}
                 aria-label={`Show products from ${products[index].name}`}
-                className={`h-2.5 rounded-full transition-all duration-300 ${
-                  productStart === index
-                    ? "w-8 bg-black"
-                    : "w-2.5 bg-white/60 hover:bg-white"
-                }`}
+                className={`h-2.5 rounded-full transition-all duration-300 ${productStart === index
+                  ? "w-8 bg-black"
+                  : "w-2.5 bg-white/60 hover:bg-white"
+                  }`}
               />
             ))}
 
