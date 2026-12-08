@@ -25,7 +25,7 @@ const categories = [
   },
   {
     title: "Luxe Partition Systems",
-    image: "/Golden-Partitions.webp",
+       image: "/imgi_6_HPL-Compact-Board.webp",
     href: "/luxe-partition-systems",
     color: "#a77b43",
     accent: "#d8b078",

@@ -134,7 +134,7 @@ const defaultProducts = [
 
 const luxeProduct = {
   name: "Luxe Partition Systems",
-  image: "/Golden-Partitions.webp",
+  image: "/imgi_6_HPL-Compact-Board.webp",
   href: "/luxe-partition-systems",
   application: "Hotels, Offices & Luxury Retail",
   series: "Luxe",

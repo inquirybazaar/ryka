@@ -23,7 +23,7 @@ const slides = [
   },
   {
     id: 2,
-    image: "/Golden-Partitions.webp",
+    image: "/luxor2.webp",
     alt: "Premium luxury restroom cubicles",
   },
 ];
