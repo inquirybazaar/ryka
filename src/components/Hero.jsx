@@ -76,6 +76,12 @@ const defaultProducts = [
     href: "/public-restroom-partitions/carlton-prime",
   },
   {
+    name: "Carlton Pristine",
+    image: "/product/imgi_13_Carlton-Pristine-2.webp",
+    href: "/public-restroom-partitions/carlton-pristine",
+   
+  },
+  {
     name: "Floatex",
     image: "/product/imgi_7_Swing-Lite-4.webp",
     href: "/public-restroom-partitions/floatex",
@@ -124,6 +130,23 @@ const defaultProducts = [
   },
 ];
 
+const luxeProduct = {
+  name: "Luxe Partition Systems",
+  image: "/Golden-Partitions.webp",
+  href: "/luxe-partition-systems",
+  application: "Hotels, Offices & Luxury Retail",
+  series: "Luxe",
+  hardware: "Golden Stainless Steel",
+  featured: "Premium",
+};
+
+const urinalsProduct = {
+  name: "Urinal Partitions",
+  image: "/imgi_7_closet-urinal.webp",
+  href: "/urinals-partitions",
+  featured: "Standard",
+};
+
 const ease = [0.22, 1, 0.36, 1];
 
 const getProductDetails = (product) => ({
@@ -134,7 +157,11 @@ const getProductDetails = (product) => ({
 });
 
 export default function Hero({ defaultProducts: suppliedProducts }) {
-  const products = suppliedProducts?.length ? suppliedProducts : defaultProducts;
+  const products = [
+    ...(suppliedProducts?.length ? suppliedProducts : defaultProducts),
+    luxeProduct,
+    urinalsProduct,
+  ];
 
   const [current, setCurrent] = useState(0);
   const [productStart, setProductStart] = useState(0);
@@ -388,7 +415,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                 scale: 0.94,
               }}
               aria-label="Previous product"
-              className="absolute -left-3 top-1/2 z-30 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-white/30 bg-[#101820] text-white shadow-xl sm:-left-5 lg:-left-14 lg:h-12 lg:w-12"
+              className="absolute left-2 top-1/2 z-30 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-white/30 bg-[#fff] text-black shadow-xl sm:left-3 lg:left-4 lg:h-12 lg:w-12"
             >
               <ArrowLeft size={22} />
             </motion.button>
@@ -534,7 +561,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                 scale: 0.94,
               }}
               aria-label="Next product"
-              className="absolute -right-3 top-1/2 z-30 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-white/30 bg-[#101820] text-white shadow-xl sm:-right-5 lg:-right-14 lg:h-12 lg:w-12"
+              className="absolute right-2 top-1/2 z-30 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-white/30 bg-[#fff] text-black shadow-xl sm:right-3 lg:right-4 lg:h-12 lg:w-12"
             >
               <ArrowRight size={22} />
             </motion.button>

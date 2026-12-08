@@ -20,6 +20,7 @@ import ClienteleMarquee from "@/components/ClienteleMarquee";
 const premiumHeroProducts = new Set([
   "Nexus Evo",
   "Nexus Canvas",
+  
   "Floatex",
   "Sky Hung",
   "Miniput",
