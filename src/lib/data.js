@@ -588,6 +588,7 @@ const productData = [
   fullTitle: "Nexus Grand Toilet Cubicles | Premium Full-Height Partitions",
   url: "/nexus-grand",
   brand: "Ryka Restroom Cubicles",
+  hardware: "SS with Aluminum",
   series: "Nexus",
   description: "The Nexus Grand is a well-balanced blend of excellent design and durability. Nexus Grand, another product by Ryka, is a series of utopian restrooms that offers excellent value for cash with special advantages. This variant, which is made of 12 mm thick high pressure compact laminate, combines extruded anodized aluminum top rail and fixing channels with stainless steel hardware. A resounding “yes” for those seeking an exceptional bathroom area that has established a reputation for affordability and unrivaled quality in the global market.",
   shortDescription: "Ryka’s Nexus Grand combines 12 mm high-pressure compact laminate with anodized aluminum top rail and stainless-steel hardware—delivering premium full-height performance at excellent value.",
@@ -717,6 +718,7 @@ const productData = [
   fullTitle: "Carlton Prime Toilet Cubicles | Washroom Partitions by Ryka",
   url: "/carlton-prime",
   brand: "Ryka Restroom Cubicles",
+  hardware: "Nylon Polyamide with Aluminum",
   series: "Carlton",
   description: "Presenting Carlton Prime, the ultimate in simplicity and tranquility. This line of restroom cubicles is modern and simple to install and maintain. This model reflects aesthetics in its construction, with polyamide hardware and an extruded powder-coated aluminum top rail for a sleek appearance. Its intermediate panel is made up of a single, unbroken piece without any joints. Every pilaster and door has chamfered edges and is 12 mm thick. If you’re looking for endurance and simplicity, Prime is the best option.",
   shortDescription: "Ryka’s Carlton Prime offers clean, joint-free panels, 12 mm thickness with chamfered edges, powder-coated aluminum top rail and polyamide hardware—simple, modern, and easy to maintain.",
@@ -846,6 +848,7 @@ const productData = [
   fullTitle: "Carlton Pristine Toilet Cubicles | Ryka Restroom Cubicles",
   url: "/carlton-pristine",
   brand: "Ryka Restroom Cubicles",
+  hardware: "Nylon Polyamide with SS",
   series: "Carlton",
   description: "Carlton Pristine is the solution for remodeling projects that wish to use pre-existing intermediate walls because of its style, durability, and stability. This model works well with existing systems because it simply requires door requirements between brick barriers. Now, swap out the old-fashioned door arrangement for contemporary stone walls, and behold! Your bathroom is completely brand-new. This type comes with nylon and polyamide fittings, as well as 12 mm thick Compact Laminate doors in a variety of colors and designs.",
   shortDescription: "Ryka’s Carlton Pristine is a door-only retrofit solution for existing masonry walls—12 mm compact laminate doors with nylon/polyamide hardware, ideal for quick restroom upgrades without full partition replacement.",
@@ -1064,6 +1067,7 @@ const productData = [
   fullTitle: "Lil-Waves Toilet Cubicles | Wavy Kids' Partitions by Ryka",
   url: "/lil-waves",
   brand: "Ryka Restroom Cubicles",
+  hardware:"SS with Aluminum",
   series: "Crown Glass",
 
   description:
@@ -1329,6 +1333,7 @@ const productData = [
   url: "/aero-kids",
   brand: "Ryka Restroom Cubicles",
   series: "Aero Kids",
+  hardware: "Nylon Polyamide with Aluminum",
 
   description:
     "Aero Kids cubicles from Ryka are smart, stylish, and comfortable restroom cubicles that are quite popular in the industry. Their clean and angular design makes them very popular with children. Nylon coating and subtle coloured accessories make them ideal for children's facilities. Aero Kids is fun yet distinctive, combining attractive aesthetics with functionality and durability.",
@@ -1449,6 +1454,7 @@ const productData = [
   url: "/half-round",
   brand: "Ryka Restroom Cubicles",
   series: "Half Round",
+  hardware: "Nylon Polyamide with Aluminum",
 
   description:
     "Every child longs for a homey sense, which Ryka's Half Round collection aims to provide. The vivid colours and rounded door edges are capped with nylon tilings, and there are small but not small things like thumb-turn locks with indicators and coat hooks. It makes sense that this design is well-liked in elementary schools and childcare facilities.",
@@ -1692,6 +1698,7 @@ const productData = [
   url: "/straight",
   brand: "Ryka Restroom Cubicles",
   series: "Straight",
+  hardware: "Nylon Polyamide with Aluminum",
 
   description:
     "A clever design from Ryka makes a children's bathroom as appealing as any other space in nurseries and play schools. This series is a timeless interpretation of toilet cubicles that are simple to set up and keep up. This model, which reflects aesthetics in design, has polyamide hardware for a sleek appearance. Straight is the greatest fit if you're looking for longevity and simplicity.",

@@ -34,8 +34,10 @@ const heroProducts = getAllProducts().map((product) => ({
   image: product.mainImage.url,
   href: getProductHref(product),
   series: product.series,
+  hardware: product.hardware,
   featured: premiumHeroProducts.has(product.productName) ? "PREMIUM" : "STANDARD",
 }));
+
 
 export default function Home() {
   return (

@@ -69,6 +69,8 @@ const defaultProducts = [
     name: "Nexus Grand",
     image: "/product/imgi_11_Nexus-Grand-2.webp",
     href: "/public-restroom-partitions/nexus-grand",
+    hardware:"SS with Aluminum",
+
   },
   {
     name: "Carlton Prime",
@@ -162,6 +164,8 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
     luxeProduct,
     urinalsProduct,
   ];
+
+  console.log(products)
 
   const [current, setCurrent] = useState(0);
   const [productStart, setProductStart] = useState(0);
@@ -436,6 +440,8 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
 
                 {products.map((product, index) => {
                   const details = getProductDetails(product);
+                 
+                  console.log(details)
                   const productKey = `${product.name}-${index}`;
                   const isHovered = hoveredProduct === productKey;
 
