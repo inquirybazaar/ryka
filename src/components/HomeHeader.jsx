@@ -64,7 +64,7 @@ export default function HomeHeader() {
       <header
         className={`fixed top-0 left-0 z-[9999] w-full transition-all duration-300 ${
           isHome && !scrolled
-            ? "bg-[#FDF8F0]/55 shadow-sm border-b border-black/5"
+            ? "bg-[#FDF8F0]/30 backdrop-blur-sm border-b border-black/5"
             : "bg-[#FDF8F0]/55 shadow-sm border-b border-black/5"
         }`}
       >

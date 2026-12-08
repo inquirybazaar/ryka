@@ -233,10 +233,9 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
       </div>
 
 
-      <div className="relative z-10 mx-auto flex min-h-screen max-w-[1800px] flex-col pb-6 pt-[90px] lg:h-full lg:min-h-0  lg:pb-5 px-0">
+      <div className="relative z-10 mx-auto flex min-h-screen max-w-[1800px] flex-col pb-6 pt-0 lg:h-full lg:min-h-0 lg:pb-5 px-0">
         <div className="grid flex-none grid-cols-1 items-start gap-5">
-          <div className="relative h-[600px] overflow-hidden border
-           border-white/50 bg-[#07111d] shadow-2xl sm:h-[450px] md:h-[600px]">
+          <div className="relative h-screen overflow-hidden border border-white/50 bg-[#07111d] shadow-2xl">
             <div className="absolute inset-0">
 
               {/* <AnimatePresence mode="wait" initial={false}>
@@ -492,7 +491,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                             className="absolute bottom-0 right-0 top-0 w-[58%] bg-white px-4 py-4 text-[#102a46] shadow-[-14px_0_35px_rgba(7,17,29,0.12)] sm:px-5 lg:px-6"
                           >
                             <div className="mb-2 flex items-start justify-between gap-2 border-b border-[#e8edf2] pb-2">
-                              <h3 className="text-sm font-bold uppercase leading-tight sm:text-base lg:text-lg">
+                              <h3 className="text-sm font-bold uppercase leading-tight sm:text-base ">
                                 {product.name}
                               </h3>
                               {product.featured && (
