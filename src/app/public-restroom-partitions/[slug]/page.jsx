@@ -263,7 +263,6 @@ export default function Page() {
             className="absolute inset-0 h-full w-full object-cover"
           />
 
-          <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent" />
 
           <div className="absolute inset-x-0 bottom-0 z-10">
             {/* <div className="mx-auto max-w-7xl px-6 pb-8 md:pb-14">
