@@ -7,28 +7,47 @@ import {
   Layers3,
   Building2,
   ShieldCheck,
+  Droplets,
+  Sparkles,
+  ClipboardCheck,
 } from "lucide-react";
 
 const benefits = [
   {
     icon: Award,
-    title: "Premium Quality Products",
-    description: "Superior craftsmanship for lasting performance.",
+    title: "Restroom Cubicle Specialists",
+    description:
+      "Backed by 20 years of industry experience, bringing specialised expertise in restroom cubicle solutions and project execution.",
   },
   {
     icon: Layers3,
-    title: "Reliable & Consistent Standards",
-    description: "Trust in quality, every time.",
+    title: "Long-Lasting Material & Hardware",
+    description:
+      "Designed with durable materials and quality hardware for lasting performance and dependable everyday use.",
   },
   {
-    icon: Building2,
-    title: "Built for Modern Commercial Spaces",
-    description: "Designed for today's professional environments.",
+    icon: Droplets,
+    title: "Water & Fire Resistance",
+    description:
+      "Engineered to withstand moisture exposure and offer reliable fire-resistant performance.",
+  },
+  {
+    icon: Sparkles,
+    title: "Hygienic & Antibacterial Surfaces",
+    description:
+      "Designed for better hygiene with surfaces that help inhibit bacterial growth.",
   },
   {
     icon: ShieldCheck,
-    title: "Durable & Easy to Maintain",
-    description: "A long-term solution with minimal upkeep.",
+    title: "Scratch & Impact Resistance",
+    description:
+      "Built to withstand everyday wear, impact and demanding high-traffic environments.",
+  },
+  {
+    icon: ClipboardCheck,
+    title: "End-to-End Project Expertise",
+    description:
+      "From product selection to precision installation, we deliver complete restroom cubicle solutions.",
   },
 ];
 
@@ -86,7 +105,7 @@ export default function WhyChooseRyka() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.8 }}
-            className="relative min-h-[380px] overflow-hidden rounded-[120px_20px_20px_20px] sm:min-h-[450px] lg:col-span-5 lg:min-h-[440px]"
+            className="relative min-h-[380px] overflow-hidden rounded-[120px_20px_20px_20px] sm:min-h-[450px] lg:col-span-5 lg:min-h-[600px]"
           >
             <img
               src="/gallery/Cb-doorz.webp"
@@ -139,11 +158,11 @@ export default function WhyChooseRyka() {
                   <motion.div
                     key={item.title}
                     variants={fadeUp}
-                    className="group flex min-h-[185px] items-start gap-5 rounded-[22px] border border-white bg-white/80 p-4 shadow-[0_8px_35px_rgba(28,65,95,0.045)] transition-all duration-500 hover:-translate-y-1 hover:border-[#026DB5]/20 hover:shadow-[0_15px_35px_rgba(2,109,181,0.09)] md:p-5"
+                    className="group flex items-start gap-4 rounded-[22px] border border-white bg-white/80 p-4 shadow-[0_8px_35px_rgba(28,65,95,0.045)] transition-all duration-500 hover:-translate-y-1 hover:border-[#026DB5]/20 hover:shadow-[0_15px_35px_rgba(2,109,181,0.09)] md:p-5"
                   >
                     {/* Icon */}
-                    <div className="flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-full bg-[#E8F3FA] text-[#026DB5] transition-all duration-500 group-hover:bg-[#026DB5] group-hover:text-white">
-                      <Icon size={34} strokeWidth={1.6} />
+                    <div className="flex h-[58px] w-[58px] shrink-0 items-center justify-center rounded-full bg-[#E8F3FA] text-[#026DB5] transition-all duration-500 group-hover:bg-[#026DB5] group-hover:text-white">
+                      <Icon size={28} strokeWidth={1.6} />
                     </div>
 
                     {/* Content */}
@@ -152,11 +171,11 @@ export default function WhyChooseRyka() {
                         0{index + 1}
                       </span>
 
-                      <h3 className="text-[16px] font-semibold leading-6 text-[#202020] md:text-[18px]">
+                      <h3 className="text-[15px] font-semibold leading-6 text-[#202020] md:text-[17px]">
                         {item.title}
                       </h3>
 
-                      <p className="mt-2 text-[13px] leading-6 text-[#737D85]">
+                      <p className="mt-2 text-[12px] leading-[1.7] text-[#737D85] md:text-[13px]">
                         {item.description}
                       </p>
                     </div>
@@ -166,7 +185,7 @@ export default function WhyChooseRyka() {
             </motion.div>
 
             {/* Bottom note */}
-            <motion.div
+            {/* <motion.div
               initial={{ opacity: 0, y: 15 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -183,7 +202,7 @@ export default function WhyChooseRyka() {
                   Serving diverse spaces with confidence
                 </span>
               </div>
-            </motion.div>
+            </motion.div> */}
 
           </div>
         </div>
