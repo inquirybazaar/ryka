@@ -253,7 +253,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                 >
                   {current === 0 ? ( */}
               <video
-                src="/hero-vid.mp4"
+                src="/WhatsApp Video 2026-12-10 at 5.50.28 PM.mp4"
                 autoPlay
                 muted
                 loop
@@ -270,7 +270,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                 style={{ objectPosition: "50% 60%" }}
               />
 
-              <img src="/logo.webp" alt="logo" className="absolute h-15 w-auto bottom-12 right-14" />
+              {/* <img src="/logo.webp" alt="logo" className="absolute h-15 w-auto bottom-12 right-14" /> */}
               {/* ) : (
                     <Image
                       src={slides[current].image}
