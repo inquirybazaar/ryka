@@ -20,7 +20,7 @@ import ClienteleMarquee from "@/components/ClienteleMarquee";
 const premiumHeroProducts = new Set([
   "Nexus Evo",
   "Nexus Canvas",
-  
+
   "Floatex",
   "Sky Hung",
   "Miniput",
@@ -43,24 +43,24 @@ export default function Home() {
   return (
     <>
       <Hero defaultProducts={heroProducts} />
-       <Counter/>
-       <ClienteleMarquee />
-       <SpaceMarquee/>
+      <Counter />
+      <ClienteleMarquee />
+      <SpaceMarquee />
       <About />
-     
+
       <Categories />
-    
-      <ShadeSelector/>
-      <WhyRyka/>
+
+      <ShadeSelector />
+      <WhyRyka />
       <Applications />
-         <Before />
+      <Before />
       <Transformation />
       <Testimonials />
-      <SupplyNetwork/>
-      <FAQSection/>
-      <ContactSection/>
-   
-    { /* <Products />
+      <SupplyNetwork />
+      <FAQSection />
+      <ContactSection />
+
+      { /* <Products />
       
        */}
     </>

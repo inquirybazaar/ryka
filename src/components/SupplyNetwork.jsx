@@ -4,6 +4,7 @@
 import { motion } from "framer-motion";
 import { MapPin, Globe2, ArrowUpRight } from "lucide-react";
 import cities from "@/lib/city";
+import Link from "next/link";
 
 export default function SupplyNetwork() {
   return (
@@ -23,7 +24,7 @@ export default function SupplyNetwork() {
           transition={{ duration: 0.7 }}
           className="mb-5 text-center"
         >
-          
+
 
           <h2 className="text-3xl font-[500] tracking-tight text-[#33203F] sm:text-4xl md:text-5xl lg:text-[54px]">
             Our Supply{" "}
@@ -47,48 +48,50 @@ export default function SupplyNetwork() {
         {/* City Network */}
         <div className="relative rounded-[25px] border border-[#EFE7F5] bg-[#FFFDFF] px-4 py-8 shadow-[0_12px_40px_rgba(66,34,91,0.045)] sm:px-8 sm:py-5 lg:px-12">
 
-  
+
 
           <div className="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-3 sm:gap-x-2.5 sm:gap-y-4">
 
             {cities.map((city, index) => (
-              <motion.div
-                key={city}
-                initial={{
-                  opacity: 0,
-                  y: 12,
-                }}
-                whileInView={{
-                  opacity: 1,
-                  y: 0,
-                }}
-                viewport={{
-                  once: true,
-                  amount: 0.1,
-                }}
-                transition={{
-                  duration: 0.35,
-                  delay: Math.min(index * 0.015, 0.5),
-                }}
-                className="group flex items-center gap-1.5 sm:gap-2.5"
-              >
-                <motion.span
-                  whileHover={{
-                    y: -3,
-                    color: "#026eb8",
-                  }}
-                  transition={{ duration: 0.2 }}
-                  className="cursor-default whitespace-nowrap text-[13px] font-medium text-[#40374A] transition-colors sm:text-[15px] md:text-base lg:text-[17px]"
-                >
-                  {city}
-                </motion.span>
+              <Link key={city} href={city.href}>
+                <motion.div
 
-                {index !== cities.length - 1 && (
-                  <span className="select-none text-[#C9B8D5]">
-                    ·
-                  </span>
-                )}
-              </motion.div>
+                  initial={{
+                    opacity: 0,
+                    y: 12,
+                  }}
+                  whileInView={{
+                    opacity: 1,
+                    y: 0,
+                  }}
+                  viewport={{
+                    once: true,
+                    amount: 0.1,
+                  }}
+                  transition={{
+                    duration: 0.35,
+                    delay: Math.min(index * 0.015, 0.5),
+                  }}
+                  className="group flex items-center gap-1.5 sm:gap-2.5"
+                >
+                  <motion.span
+                    whileHover={{
+                      y: -3,
+                      color: "#026eb8",
+                    }}
+                    transition={{ duration: 0.2 }}
+                    className="cursor-default whitespace-nowrap text-[13px] font-medium text-[#40374A] transition-colors sm:text-[15px] md:text-base lg:text-[17px]"
+                  >
+                    {city?.name}
+                  </motion.span>
+
+                  {index !== cities.length - 1 && (
+                    <span className="select-none text-[#C9B8D5]">
+                      ·
+                    </span>
+                  )}
+                </motion.div>
+              </Link>
             ))}
 
           </div>
@@ -109,7 +112,7 @@ export default function SupplyNetwork() {
         </div>
 
         {/* Bottom Message */}
-     
+
 
       </div>
     </section>

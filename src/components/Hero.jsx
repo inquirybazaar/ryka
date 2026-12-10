@@ -69,7 +69,7 @@ const defaultProducts = [
     name: "Nexus Grand",
     image: "/product/imgi_11_Nexus-Grand-2.webp",
     href: "/public-restroom-partitions/nexus-grand",
-    hardware:"SS with Aluminum",
+    hardware: "SS with Aluminum",
 
   },
   {
@@ -81,7 +81,7 @@ const defaultProducts = [
     name: "Carlton Pristine",
     image: "/product/imgi_13_Carlton-Pristine-2.webp",
     href: "/public-restroom-partitions/carlton-pristine",
-   
+
   },
   {
     name: "Floatex",
@@ -231,7 +231,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
           }}
         /> */}
 
-        <div className="absolute inset-0 bg-white/20" />
+        {/* <div className="absolute inset-0 bg-white/20" /> */}
 
 
       </div>
@@ -253,7 +253,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                 >
                   {current === 0 ? ( */}
               <video
-                src="/hero-banner.mp4"
+                src="/hero-video.mp4"
                 autoPlay
                 muted
                 loop
@@ -283,13 +283,13 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
 
               {/* <div className="pointer-events-none absolute inset-0 bg-[#06111c]/40" /> */}
 
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/40 via-black/5 to-black/20" />
+              {/* <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/40 via-black/5 to-black/20" /> */}
 
             </div>
 
             {/* SLIDER CONTENT */}
 
-            <div className="absolute inset-0 z-10 flex items-center justify-center px-4 text-center sm:px-10 md:px-16">
+            {/* <div className="absolute inset-0 z-10 flex items-center justify-center px-4 text-center sm:px-10 md:px-16">
 
               <AnimatePresence mode="wait">
 
@@ -342,7 +342,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
 
               </AnimatePresence>
 
-            </div>
+            </div> */}
 
             {/* RIGHT SLIDER INDICATORS */}
 
@@ -440,7 +440,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
 
                 {products.map((product, index) => {
                   const details = getProductDetails(product);
-                 
+
                   console.log(details)
                   const productKey = `${product.name}-${index}`;
                   const isHovered = hoveredProduct === productKey;
