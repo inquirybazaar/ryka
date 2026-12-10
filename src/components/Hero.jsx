@@ -253,7 +253,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                 >
                   {current === 0 ? ( */}
               <video
-                src="/hero-video.mp4"
+                src="/hero-vid.mp4"
                 autoPlay
                 muted
                 loop
@@ -266,8 +266,11 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                     e.currentTarget.error
                   );
                 }}
-                className="absolute inset-0 h-full w-full object-cover"
+                className="absolute inset-0 h-full w-full object-cover object-bottom"
+                style={{ objectPosition: "50% 60%" }}
               />
+
+              <img src="/logo.webp" alt="logo" className="absolute h-15 w-auto bottom-12 right-14" />
               {/* ) : (
                     <Image
                       src={slides[current].image}

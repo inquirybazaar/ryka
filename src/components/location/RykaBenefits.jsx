@@ -7,52 +7,51 @@ import "swiper/css";
 import "swiper/css/pagination";
 import "swiper/css/navigation";
 
-const benefits = [
-    {
-        number: "01",
-        title: "Superior Material Quality",
-        description:
-            "We use premium-grade HPL compact laminate that resists water, humidity, scratches and heavy usage, ensuring excellent durability and long-lasting performance.",
-        icon: "✦",
-    },
-    {
-        number: "02",
-        title: "Preferred Manufacturer in Meerut",
-        description:
-            "Ryka provides trusted toilet cubicle solutions for corporates, malls, airports, schools, gyms, fitness centres and commercial establishments.",
-        icon: "◆",
-    },
-    {
-        number: "03",
-        title: "Experienced Installation Team",
-        description:
-            "Our experienced professionals ensure precise installation, durable fittings and quality workmanship for reliable restroom solutions.",
-        icon: "✧",
-    },
-    {
-        number: "04",
-        title: "Nationwide Delivery & Installation",
-        description:
-            "From small installations to large commercial projects, Ryka provides pan-India delivery and professional installation services.",
-        icon: "➜",
-    },
-    {
-        number: "05",
-        title: "Commitment to Excellence",
-        description:
-            "We focus on customer satisfaction, innovative solutions, dependable service and after-sales support to build lasting relationships.",
-        icon: "★",
-    },
-    {
-        number: "06",
-        title: "Customized Designs",
-        description:
-            "Choose customized layouts, colours, finishes and configurations that complement your brand identity and restroom interiors.",
-        icon: "✎",
-    },
-];
-
-const RykaBenefits = () => {
+const RykaBenefits = ({ city }) => {
+    const benefits = [
+        {
+            number: "01",
+            title: "Superior Material Quality",
+            description:
+                "We use premium-grade HPL compact laminate that resists water, humidity, scratches and heavy usage, ensuring excellent durability and long-lasting performance.",
+            icon: "✦",
+        },
+        {
+            number: "02",
+            title: `Preferred Manufacturer in ${city.name}`,
+            description:
+                "Ryka provides trusted toilet cubicle solutions for corporates, malls, airports, schools, gyms, fitness centres and commercial establishments.",
+            icon: "◆",
+        },
+        {
+            number: "03",
+            title: "Experienced Installation Team",
+            description:
+                "Our experienced professionals ensure precise installation, durable fittings and quality workmanship for reliable restroom solutions.",
+            icon: "✧",
+        },
+        {
+            number: "04",
+            title: "Nationwide Delivery & Installation",
+            description:
+                "From small installations to large commercial projects, Ryka provides pan-India delivery and professional installation services.",
+            icon: "➜",
+        },
+        {
+            number: "05",
+            title: "Commitment to Excellence",
+            description:
+                "We focus on customer satisfaction, innovative solutions, dependable service and after-sales support to build lasting relationships.",
+            icon: "★",
+        },
+        {
+            number: "06",
+            title: "Customized Designs",
+            description:
+                "Choose customized layouts, colours, finishes and configurations that complement your brand identity and restroom interiors.",
+            icon: "✎",
+        },
+    ];
     return (
         <section className="relative overflow-hidden bg-white py-12 lg:py-15">
             <div className="mx-auto max-w-7xl px-5 lg:px-8">
@@ -68,7 +67,7 @@ const RykaBenefits = () => {
                     <h2 className="mb-2 text-3xl font-extrabold leading-tight text-[#026db5] md:text-5xl">
                         Why Choose Ryka Restroom
                         <span className="text-[#e2b832]">
-                            {" "}Cubicles in Meerut?
+                            {" "}Cubicles in {city.name}?
                         </span>
                     </h2>
 

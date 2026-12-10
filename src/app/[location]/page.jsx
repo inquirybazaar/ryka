@@ -7,6 +7,8 @@ import About from "@/components/location/About";
 import ShadeSelector from "@/components/ShadeSelector";
 import ToiletCubicle from "@/components/location/ToiletCubicle";
 import RykaBenefits from "@/components/location/RykaBenefits";
+import RykaIndustries from "@/components/location/RykaIndustries";
+import RykaFAQ from "@/components/location/RykaFAQ";
 
 const BASE_URL = "https://toiletcubiclespartition.com";
 
@@ -115,11 +117,15 @@ export default async function LocationPage({ params }) {
 
             <About city={city} />
 
-            <ShadeSelector />
+            <ShadeSelector city={city} />
 
             <ToiletCubicle city={city} />
 
-            <RykaBenefits />
+            <RykaBenefits city={city} />
+
+            <RykaIndustries city={city} />
+
+            <RykaFAQ city={city} />
         </main>
     );
 }
