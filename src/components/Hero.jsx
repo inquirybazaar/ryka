@@ -253,7 +253,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                 >
                   {current === 0 ? ( */}
               <video
-                src="/WhatsApp Video 2026-12-10 at 5.50.28 PM.mp4"
+                src="/WhatsApp Video 2026-12-10 at 5.57.49 PM.mp4"
                 autoPlay
                 muted
                 loop
