@@ -193,13 +193,13 @@ export default function Footer() {
       </div>
 
       {/* Back To Top - Text Only */}
-      <button
+      {/* <button
         onClick={scrollToTop}
         aria-label="Back to top"
         className="fixed right-5 bottom-0 z-50 w-[39px] h-[41px] bg-[#999999] text-white flex items-center justify-center hover:bg-white hover:text-black transition-all text-xl"
       >
         ↑
-      </button>
+      </button> */}
 
     </footer>
   );

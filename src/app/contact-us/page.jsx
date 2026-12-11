@@ -44,9 +44,8 @@ function Field({ icon: Icon, label, alignTop = false, children }) {
         <Icon
           size={17}
           strokeWidth={1.8}
-          className={`absolute left-4 text-[#9a9a9a] transition-colors group-focus-within:text-[#169bc8] pointer-events-none ${
-            alignTop ? "top-[17px]" : "top-1/2 -translate-y-1/2"
-          }`}
+          className={`absolute left-4 text-[#9a9a9a] transition-colors group-focus-within:text-[#169bc8] pointer-events-none ${alignTop ? "top-[17px]" : "top-1/2 -translate-y-1/2"
+            }`}
         />
         {children}
       </div>
@@ -195,7 +194,7 @@ export default function ContactUs() {
 
             <h2
               className="text-[36px] sm:text-[42px] font-bold text-black  leading-tight tracking-tight"
-             
+
             >
               Get in Touch
             </h2>
@@ -458,7 +457,7 @@ export default function ContactUs() {
           style={{
             border: 0,
             minHeight: "600px",
-            filter: "grayscale(100%) contrast(0.9)",
+            // filter: "grayscale(100%) contrast(0.9)",
           }}
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"

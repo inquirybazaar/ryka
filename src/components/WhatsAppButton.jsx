@@ -11,7 +11,7 @@ export default function WhatsAppButton() {
   if (isAdmin) return null;
 
   return (
-    <div className="fixed bottom-14 right-3 z-[9998] flex flex-col items-center gap-3 sm:bottom-12 sm:right-3">
+    <div className="fixed bottom-6 right-3 z-[9998] flex flex-col items-center gap-3">
       <a
         href="tel:+919667233007"
         aria-label="Call us"
