@@ -38,9 +38,9 @@ export default function Career() {
     if (!/^\d{10}$/.test(cleanPhone)) {
       return alert("Enter a valid 10-digit phone number");
     }
-
+    const webisteUrl = window.location.hostname + window.location.pathname;
     const payload = {
-      platform: "Ryka Restroom Cubicles",
+      platform: webisteUrl || "Ryka Restroom Cubicles",
       supplierToken: "6a9bb67ac077e066ff1e0d9e",
       platformEmail: "rykarestroomcubicle@gmail.com",
       name: formData.name,

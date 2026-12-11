@@ -56,9 +56,8 @@ function Field({ icon: Icon, label, alignTop = false, children }) {
         <Icon
           size={16}
           strokeWidth={1.8}
-          className={`absolute left-3.5 text-[#9a9a9a] transition-colors group-focus-within:text-[#169bc8] pointer-events-none ${
-            alignTop ? "top-[13px]" : "top-1/2 -translate-y-1/2"
-          }`}
+          className={`absolute left-3.5 text-[#9a9a9a] transition-colors group-focus-within:text-[#169bc8] pointer-events-none ${alignTop ? "top-[13px]" : "top-1/2 -translate-y-1/2"
+            }`}
         />
         {children}
       </div>
@@ -88,9 +87,8 @@ function HardwareCard({ item }) {
 function SpecRow({ spec, measurement, highlight, unit }) {
   return (
     <div
-      className={`grid grid-cols-2 gap-4 px-6 py-4 text-sm transition-colors hover:bg-[#eaf6fb] ${
-        highlight ? "bg-[#f4f9fc]" : "bg-white"
-      }`}
+      className={`grid grid-cols-2 gap-4 px-6 py-4 text-sm transition-colors hover:bg-[#eaf6fb] ${highlight ? "bg-[#f4f9fc]" : "bg-white"
+        }`}
     >
       <span className="font-medium text-gray-600">{spec}</span>
 
@@ -125,8 +123,8 @@ export default function Page() {
   // Find matching product from data.js
   const product = Array.isArray(productData)
     ? productData.find(
-        (item) => normalizeSlug(item.url) === normalizeSlug(currentSlug)
-      )
+      (item) => normalizeSlug(item.url) === normalizeSlug(currentSlug)
+    )
     : null;
 
   // Product not found
@@ -180,9 +178,9 @@ export default function Page() {
     const email = fd.get("email")?.toString().trim();
     const phone = fd.get("mobile")?.toString().trim();
     const message = fd.get("message")?.toString().trim();
-
+    const webisteUrl = window.location.hostname + window.location.pathname;
     const formData = {
-      platform: "Ryka Restroom Cubicles",
+      platform: webisteUrl || "Ryka Restroom Cubicles",
       supplierToken: "6a9bb67ac077e066ff1e0d9e",
       platformEmail: "rykarestroomcubicle@gmail.com",
       name,
@@ -460,7 +458,7 @@ export default function Page() {
             <div className="bg-white rounded-[4px] border-t-4 border-[#169bc8] shadow-[0_12px_40px_rgba(0,0,0,0.12)] px-6 sm:px-7 py-5 sm:py-6">
               <h2
                 className="text-[28px] sm:text-[32px] font-bold text-black leading-tight tracking-tight"
-                
+
               >
                 Get in Touch
               </h2>

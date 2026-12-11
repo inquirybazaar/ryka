@@ -40,7 +40,7 @@ const getShadeImage = (shade) => {
     .toLowerCase()
     .trim()
     .replace(/\s+/g, "-");
-    console.log(imageName)
+  console.log(imageName)
 
   return `/variant2/${imageName}.jpeg`;
 };
@@ -88,18 +88,17 @@ export default function ShadeSelector() {
 
     const extra = fd.get("message")?.toString().trim();
     const projectType = fd.get("projectType")?.toString();
-
+    const webisteUrl = window.location.hostname + window.location.pathname;
     const formData = {
-      platform: "Ryka Restroom Cubicles",
+      platform: webisteUrl || "Ryka Restroom Cubicles",
       supplierToken: "6a9bb67ac077e066ff1e0d9e",
       platformEmail: "rykarestroomcubicle@gmail.com",
       name: fd.get("name")?.toString().trim(),
       email: fd.get("email")?.toString().trim(),
       phone,
       product: projectType || "Restroom Cubicles",
-      message: `Shade: ${shade.name} (${shade.code}) | Finish: ${selectedFinish}${
-        extra ? ` | ${extra}` : ""
-      }`,
+      message: `Shade: ${shade.name} (${shade.code}) | Finish: ${selectedFinish}${extra ? ` | ${extra}` : ""
+        }`,
       place: "N/A",
     };
 
@@ -226,11 +225,10 @@ export default function ShadeSelector() {
                 <button
                   key={finish}
                   onClick={() => setSelectedFinish(finish)}
-                  className={`px-4 py-3 text-[11px] font-bold tracking-[0.5px] border transition-all duration-300 ${
-                    selectedFinish === finish
+                  className={`px-4 py-3 text-[11px] font-bold tracking-[0.5px] border transition-all duration-300 ${selectedFinish === finish
                       ? "bg-[#d9b431] border-[#d9b431] text-[#101827]"
                       : "bg-[#244675]/70 border-[#52698c] text-[#d3dce8] hover:border-[#d9b431]"
-                  }`}
+                    }`}
                 >
                   {finish.toUpperCase()}
                 </button>
@@ -255,11 +253,10 @@ export default function ShadeSelector() {
                   title={`${item.name} - ${item.code}`}
                   aria-label={`Select ${item.name}`}
                   aria-pressed={selectedShade === index}
-                  className={`relative aspect-square w-full rounded-[2px] border-2 transition-all duration-200 ${
-                    selectedShade === index
+                  className={`relative aspect-square w-full rounded-[2px] border-2 transition-all duration-200 ${selectedShade === index
                       ? "border-[#e6bc28] outline outline-1 outline-[#e6bc28] outline-offset-[2px] z-10"
                       : "border-white/10 hover:border-white/60"
-                  }`}
+                    }`}
                   style={{
                     backgroundColor: item.color,
                   }}

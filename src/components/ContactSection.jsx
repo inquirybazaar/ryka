@@ -59,9 +59,9 @@ export default function ContactSection() {
     }
 
     setLoading(true);
-
+    const webisteUrl = window.location.hostname + window.location.pathname;
     const formData = {
-      platform: "Ryka Restroom Cubicles",
+      platform: webisteUrl || "Ryka Restroom Cubicles",
       supplierToken: "6a9bb67ac077e066ff1e0d9e",
       platformEmail: "rykarestroomcubicle@gmail.com",
       name,

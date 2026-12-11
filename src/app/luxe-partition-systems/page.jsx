@@ -103,9 +103,8 @@ function DarkField({ icon: Icon, label, alignTop = false, children }) {
         <Icon
           size={16}
           strokeWidth={1.8}
-          className={`absolute left-3.5 text-white/45 transition-colors group-focus-within:text-[#F4C735] pointer-events-none ${
-            alignTop ? "top-[13px]" : "top-1/2 -translate-y-1/2"
-          }`}
+          className={`absolute left-3.5 text-white/45 transition-colors group-focus-within:text-[#F4C735] pointer-events-none ${alignTop ? "top-[13px]" : "top-1/2 -translate-y-1/2"
+            }`}
         />
         {children}
       </div>
@@ -123,9 +122,9 @@ export default function HeroSlider() {
 
     const form = e.currentTarget;
     const fd = new FormData(form);
-
+    const webisteUrl = window.location.hostname + window.location.pathname;
     const formData = {
-      platform: "Ryka Restroom Cubicles",
+      platform: webisteUrl || "Ryka Restroom Cubicles",
       supplierToken: "6a9bb67ac077e066ff1e0d9e",
       platformEmail: "rykarestroomcubicle@gmail.com",
       name: fd.get("name")?.toString().trim(),
