@@ -35,6 +35,7 @@ const heroProducts = getAllProducts().map((product) => ({
   href: getProductHref(product),
   series: product.series,
   hardware: product.hardware,
+  application: product.application,
   featured: premiumHeroProducts.has(product.productName) ? "PREMIUM" : "STANDARD",
 }));
 

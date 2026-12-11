@@ -9,50 +9,92 @@ import {
   Gem,
   Accessibility,
   RotateCcw,
+  Award,
+  Layers3,
+  Sparkles,
+  ClipboardCheck,
 } from "lucide-react";
 
 const features = [
   {
-    icon: Droplets,
-    title: "100% Waterproof",
+    icon: Award,
+    title: "Restroom Cubicle Specialists",
     description:
-      "High-pressure compact laminate (HPL) and HDPE panels resist swelling, rusting and delamination — even in gyms, pools and high-humidity zones.",
+      "Backed by 20 years of industry experience, bringing specialised expertise in restroom cubicle solutions and project execution.",
     texture: "water",
   },
   {
-    icon: ShieldCheck,
-    title: "Hardware that Doesn’t Rust",
+    icon: Layers3,
+    title: "Long-Lasting Material & Hardware",
     description:
-      "Rust-proof aluminium alloy profiles with Grade 304 stainless steel fittings, tested for chemical resistance and load-bearing strength.",
+      "Designed with durable materials and quality hardware for lasting performance and dependable everyday use.",
     texture: "metal",
   },
   {
-    icon: ShieldPlus,
-    title: "Hygienic & Anti-bacterial",
+    icon: Droplets,
+    title: "Water & Fire Resistance",
     description:
-      "Non-porous, anti-graffiti surfaces resist stains, mould and odour. Daily cleaning needs only a damp cloth and mild soap.",
+      "Engineered to withstand moisture exposure and offer reliable fire-resistant performance.",
     texture: "hygiene",
   },
   {
-    icon: Gem,
-    title: "Scratch & Impact Resistant",
+    icon: Sparkles,
+    title: "Hygienic & Antibacterial Surfaces",
     description:
-      "Built for high-footfall areas like airports, malls and metro stations — panels keep their finish under heavy daily use.",
+      "Designed for better hygiene with surfaces that help inhibit bacterial growth.",
     texture: "scratch",
   },
   {
-    icon: Accessibility,
-    title: "Accessible by Design",
+    icon: ShieldCheck,
+    title: "Scratch & Impact Resistance",
     description:
-      "ADA-compliant options with wider entrances, lever handles, grab bars and wheelchair clearance for elderly and differently-abled users.",
+      "Built to withstand everyday wear, impact and demanding high-traffic environments.",
     texture: "access",
   },
   {
-    icon: RotateCcw,
-    title: "Low Maintenance, Long Life",
-    description:
-      "No repainting, no polishing, no wet-work repairs. Modular parts are individually replaceable, keeping lifetime cost low.",
+    icon: ClipboardCheck,
+    title: "End-to-End Project Expertise",
+    description: "From product selection to precision installation, we deliver complete restroom cubicle solutions.",
     texture: "maintenance",
+  },
+];
+
+const benefits = [
+  {
+    icon: Award,
+    title: "Restroom Cubicle Specialists",
+    description:
+      "Backed by 20 years of industry experience, bringing specialised expertise in restroom cubicle solutions and project execution.",
+  },
+  {
+    icon: Layers3,
+    title: "Long-Lasting Material & Hardware",
+    description:
+      "Designed with durable materials and quality hardware for lasting performance and dependable everyday use.",
+  },
+  {
+    icon: Droplets,
+    title: "Water & Fire Resistance",
+    description:
+      "Engineered to withstand moisture exposure and offer reliable fire-resistant performance.",
+  },
+  {
+    icon: Sparkles,
+    title: "Hygienic & Antibacterial Surfaces",
+    description:
+      "Designed for better hygiene with surfaces that help inhibit bacterial growth.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Scratch & Impact Resistance",
+    description:
+      "Built to withstand everyday wear, impact and demanding high-traffic environments.",
+  },
+  {
+    icon: ClipboardCheck,
+    title: "End-to-End Project Expertise",
+    description:
+      "From product selection to precision installation, we deliver complete restroom cubicle solutions.",
   },
 ];
 
