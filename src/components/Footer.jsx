@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { FaFacebookF, FaInstagram, FaLinkedinIn, FaYoutube } from "react-icons/fa";
-import { FaXTwitter } from "react-icons/fa6";
+import { FaLocationDot, FaXTwitter } from "react-icons/fa6";
 
 const pages = [
   { name: "Blogs", href: "/blogs" },
@@ -154,6 +154,14 @@ export default function Footer() {
                 </li>
               ))}
             </ul>
+
+            <h3 className="text-[17px] font-bold mt-4 mb-2">
+              Support
+            </h3>
+
+            <p className="flex items-start gap-2">
+              <FaLocationDot size={20} /> H3/216, Vardhman Plaza Tower,<br /> Netaji Subhash Place, Pitampura,<br /> New Delhi - 110034
+            </p>
           </div>
 
         </div>
@@ -178,9 +186,7 @@ export default function Footer() {
               Inquiry Bazaar Pvt. Ltd.
             </a>
             {"  "}
-            <a href="#" className="underline hover:text-gray-400">
-              B2B Marketplace
-            </a>
+            B2B Marketplace
           </p>
 
         </div>

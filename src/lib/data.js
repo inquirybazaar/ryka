@@ -1699,7 +1699,7 @@ const productData = [
     brand: "Ryka Restroom Cubicles",
     series: "Straight",
     hardware: "Nylon Polyamide with Aluminum",
-
+    application: "Kids Restroom",
     description:
       "A clever design from Ryka makes a children's bathroom as appealing as any other space in nurseries and play schools. This series is a timeless interpretation of toilet cubicles that are simple to set up and keep up. This model, which reflects aesthetics in design, has polyamide hardware for a sleek appearance. Straight is the greatest fit if you're looking for longevity and simplicity.",
 

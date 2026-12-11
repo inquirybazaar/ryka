@@ -15,10 +15,10 @@ const navigation = [
   { name: "Home", href: "/" },
   { name: "About Us", href: "/about-us" },
   { name: "Solutions", href: "/solutions" },
-  { name: "Blog", href: "/blog" },
+  { name: "Blog", href: "/blogs" },
   { name: "Contacts", href: "/contact-us" },
   { name: "Why Choose Us", href: "/why-choose-us" },
-  { name: "Latest Creations", href: "/latest-creations" },
+  // { name: "Latest Creations", href: "/latest-creations" },
   { name: "Clientele", href: "/clientele" },
   { name: "Careers", href: "/careers" },
 ];
@@ -33,10 +33,10 @@ const solutions = [
 ];
 
 const socialLinks = [
-  { icon: FaFacebookF, href: "https://facebook.com/", label: "Facebook" },
-  { icon: FaLinkedinIn, href: "https://linkedin.com/", label: "LinkedIn" },
-  { icon: FaInstagram, href: "https://instagram.com/", label: "Instagram" },
-  { icon: FaYoutube, href: "https://youtube.com/", label: "YouTube" },
+  { icon: FaFacebookF, href: "https://www.facebook.com/teaminteriorsolutions/", label: "Facebook" },
+  { icon: FaLinkedinIn, href: "https://www.linkedin.com/in/team-interior-solution/", label: "LinkedIn" },
+  { icon: FaInstagram, href: "https://www.instagram.com/ryka_restroom_cubicles/", label: "Instagram" },
+  { icon: FaYoutube, href: "https://www.youtube.com/@rykarestroomsubicles", label: "YouTube" },
 ];
 
 export default function Menupopup({ open, onClose }) {
@@ -63,9 +63,8 @@ export default function Menupopup({ open, onClose }) {
       aria-modal="true"
       aria-label="Site menu"
       aria-hidden={!open}
-      className={`fixed inset-0 z-[10000] overflow-y-auto bg-white text-black transition-[transform,visibility] duration-500 ease-in-out ${
-        open ? "visible translate-y-0" : "invisible -translate-y-full"
-      }`}
+      className={`fixed inset-0 z-[10000] overflow-y-auto bg-white text-black transition-[transform,visibility] duration-500 ease-in-out ${open ? "visible translate-y-0" : "invisible -translate-y-full"
+        }`}
     >
       <div className="relative min-h-full w-full">
         {/* Close Button */}
