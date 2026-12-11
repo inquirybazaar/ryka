@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import { FaWhatsapp } from "react-icons/fa";
 import { Phone } from "lucide-react";
+import { handleCallClick, handleWhatsappClick } from "@/lib/track";
 
 export default function WhatsAppButton() {
   const pathname = usePathname();
@@ -12,7 +13,7 @@ export default function WhatsAppButton() {
 
   return (
     <div className="fixed bottom-6 right-3 z-[9998] flex flex-col items-center gap-3">
-      <a
+      <a onClick={() => handleCallClick({ source: "Website Navbar", })}
         href="tel:+919667233007"
         aria-label="Call us"
         title="Call us"
@@ -21,7 +22,7 @@ export default function WhatsAppButton() {
         <Phone className="h-7 w-7" aria-hidden="true" />
       </a>
 
-      <a
+      <a onClick={() => handleWhatsappClick({ source: "Website Navbar", })}
         href="https://wa.me/919873516255"
         target="_blank"
         rel="noopener noreferrer"

@@ -574,7 +574,7 @@ async function main() {
 if (require.main === module) {
   main().catch(async (e) => {
     console.error(e)
-    if (mongoose) await mongoose.disconnect().catch(() => {})
+    if (mongoose) await mongoose.disconnect().catch(() => { })
     process.exit(1)
   })
 }

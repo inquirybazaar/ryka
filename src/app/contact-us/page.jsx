@@ -16,6 +16,7 @@ import {
   ChevronDown,
 } from "lucide-react";
 import FlowerBackdrop from "@/components/FlowerBackdrop";
+import { handleCallClick } from "@/lib/track";
 
 /* ================= SHARED STYLES ================= */
 
@@ -423,15 +424,15 @@ export default function ContactUs() {
 
                   <div className="flex md:text-2xl  flex-col gap-2 text-[12px] text-white/90">
 
-                    <a href="tel:+919873516255" className="hover:text-[#26a9d2] transition-colors">
+                    <a onClick={() => handleCallClick({ source: "Website Navbar", })} href="tel:+919873516255" className="hover:text-[#26a9d2] transition-colors">
                       91-9873516255
                     </a>
 
-                    <a href="tel:+919667233007" className="hover:text-[#26a9d2] transition-colors">
+                    <a onClick={() => handleCallClick({ source: "Website Navbar", })} href="tel:+919667233007" className="hover:text-[#26a9d2] transition-colors">
                       91-9667233007
                     </a>
 
-                    <a href="tel:01145118057" className="hover:text-[#26a9d2] transition-colors">
+                    <a onClick={() => handleCallClick({ source: "Website Navbar", })} href="tel:01145118057" className="hover:text-[#26a9d2] transition-colors">
                       011-4511-8057
                     </a>
 

@@ -10,6 +10,7 @@ import {
   FaInstagram,
   FaYoutube,
 } from "react-icons/fa";
+import { handleCallClick } from "@/lib/track";
 
 const navigation = [
   { name: "Home", href: "/" },
@@ -142,15 +143,15 @@ export default function Menupopup({ open, onClose }) {
 
               <div className="flex items-center gap-2 flex-wrap">
                 <Phone size={15} />
-                <a href="tel:+919873516255" className="hover:text-[#1680b8]">
+                <a onClick={() => handleCallClick({ source: "Website Navbar", })} href="tel:+919873516255" className="hover:text-[#1680b8]">
                   91-9873516255
                 </a>
                 <span>|</span>
-                <a href="tel:+919667233007" className="hover:text-[#1680b8]">
+                <a onClick={() => handleCallClick({ source: "Website Navbar", })} href="tel:+919667233007" className="hover:text-[#1680b8]">
                   91-9667233007
                 </a>
                 <span>|</span>
-                <a href="tel:01145118057" className="hover:text-[#1680b8]">
+                <a onClick={() => handleCallClick({ source: "Website Navbar", })} href="tel:01145118057" className="hover:text-[#1680b8]">
                   011-4511-8057
                 </a>
               </div>
