@@ -1,7 +1,12 @@
 import BlogPage from "@/components/BlogPage"
 
-
 export const revalidate = 60
+
+export const metadata = {
+  title: "Blogs | Ryka Restroom Cubicles",
+  description: "Insights on toilet cubicle partitions, washroom design and restroom solutions.",
+  alternates: { canonical: "/blogs" },
+}
 
 export default function Blogs() {
   return (

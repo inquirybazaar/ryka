@@ -19,6 +19,8 @@ export const metadata = {
   title: "Toilet Cubicles Partitions | Washroom Partitions in India | Ryka",
   description:
     "Ryka Restroom Cubicles - Trusted Toilet Cubicles Partition Manufacturer in India. Premium public restroom partitions, luxe systems & kids restroom solutions.",
+  metadataBase: new URL("https://toiletcubiclespartition.com"),
+  alternates: { canonical: "/" },
 };
 
 export default function RootLayout({ children }) {

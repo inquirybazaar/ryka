@@ -13,6 +13,7 @@ export async function generateMetadata({ params }) {
   return {
     title: blog.metaTitle || `${blog.title} | Ryka Cubicles`,
     description: blog.metaDescription || plainText(blog.content).slice(0, 160),
+    alternates: { canonical: `/blogs/${slug}` },
     openGraph: { images: [blog.image] },
   }
 }

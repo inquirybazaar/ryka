@@ -17,6 +17,7 @@ export const metadata = {
   title: "All Products | Toilet Cubicles & Washroom Partitions | Ryka",
   description:
     "Browse every Ryka restroom partition range: public restroom partitions, luxe partition systems, kids restroom partitions and urinal partitions.",
+  alternates: { canonical: "/solutions" },
 };
 
 export default function ProductsPage() {
