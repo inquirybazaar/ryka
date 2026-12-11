@@ -14,31 +14,31 @@ const featuredProducts = [
     {
         id: 1,
         productName: "Sky Hung",
-        url: "/sky-hung",
+        url: "/public-restroom-partitions/sky-hung",
         image: "/product/imgi_8_top-hung-2.webp",
     },
     {
         id: 2,
         productName: "Floatex",
-        url: "/floatex",
+        url: "/public-restroom-partitions/floatex",
         image: "/product/imgi_7_Swing-Lite-4.webp",
     },
     {
         id: 3,
         productName: "Nexus Evo",
-        url: "/nexus-evo",
+        url: "/public-restroom-partitions/nexus-evo",
         image: "/product/imgi_9_Nexus-Evos.webp",
     },
     {
         id: 4,
         productName: "Nexus Canvas",
-        url: "/nexus-canvas",
+        url: "/public-restroom-partitions/nexus-canvas",
         image: "/product/imgi_10_Nexus-Canvas-1.webp",
     },
     {
         id: 5,
         productName: "Nexus Grand",
-        url: "/nexus-grand",
+        url: "/public-restroom-partitions/nexus-grand",
         image: "/product/imgi_11_Nexus-Grand-2.webp",
     },
 ];
