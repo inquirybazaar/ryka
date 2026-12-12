@@ -45,7 +45,7 @@ const featuredProducts = [
 
 export default function About({ city }) {
     return (
-        <section className="overflow-hidden bg-[#f4f8fc] py-10 sm:py-12 lg:py-15">
+        <section className="overflow-hidden bg-[#f4f8fc] py-6 sm:py-12 ">
             <div className="mx-auto grid max-w-[1400px] grid-cols-1 items-center gap-8 px-4 sm:px-8 lg:grid-cols-2 lg:gap-16">
 
                 {/* LEFT CONTENT */}

@@ -6,14 +6,14 @@ export default function ToiletCubicle({ city }) {
     const cityName = city?.name || "India";
 
     return (
-        <section className="bg-white py-10 sm:py-12 lg:py-14">
+        <section className="bg-white py-6 sm:py-12 ">
             <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-5 sm:px-8 lg:grid-cols-2 lg:gap-16">
 
                 {/* LEFT IMAGE */}
                 <div className="relative">
                     <div className="relative min-h-[350px] overflow-hidden rounded-2xl sm:min-h-[480px]">
                         <Image
-                            src="/product/imgi_9_Nexus-Evos.webp"
+                            src="/gallery/Strength.webp"
                             alt={`Premium toilet cubicle installation in ${cityName}`}
                             fill
                             priority={false}

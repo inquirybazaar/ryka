@@ -121,7 +121,7 @@ const RykaFAQ = ({ city }) => {
     };
 
     return (
-        <section className="relative overflow-hdden bg-white py-12 lg:py-15">
+        <section className="relative overflow-hdden bg-white py-6 md:py-12">
 
             {/* Background Decoration */}
             {/* <div className="pointer-events-none absolute -top-40 -right-40 h-96 w-96 rounded-full bg-[#026db5]/5 blur-3xl" /> */}
@@ -130,23 +130,23 @@ const RykaFAQ = ({ city }) => {
             <div className="relative mx-auto max-w-[1400px] px-5 lg:px-8">
 
                 {/* Section Heading */}
-                <div className="mb-10 text-center">
+                <div className="mb-5 md:mb-10 text-center">
                     <span className="mb-2 inline-flex items-center gap-3 text-sm font-bold uppercase tracking-[3px] text-[#026db5]">
                         <span className="h-[2px] w-8 bg-[#e2b832]" />
                         Frequently Asked Questions
                         <span className="h-[2px] w-8 bg-[#e2b832]" />
                     </span>
 
-                    <h2 className="text-3xl font-extrabold text-[#026db5] md:text-5xl">
+                    <h2 className="text-[23px] font-extrabold text-[#026db5] md:text-5xl">
                         Everything You Need to Know
-                        <span className="block mt-2 text-[#e2b832]">
+                        <span className="block md:mt-2 text-[#e2b832]">
                             About Toilet Cubicles
                         </span>
                     </h2>
                 </div>
 
                 {/* Main Grid */}
-                <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
+                <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12 lg:gap-12">
                     {/* LEFT FAQ SECTION */}
                     <div className="lg:col-span-7">
                         <div className="mb-5">

@@ -53,7 +53,7 @@ const RykaBenefits = ({ city }) => {
         },
     ];
     return (
-        <section className="relative overflow-hidden bg-white py-12 lg:py-15">
+        <section className="relative overflow-hidden bg-white py-6 md:py-12">
             <div className="mx-auto max-w-7xl px-5 lg:px-8">
                 {/* Heading */}
                 <div className="mx-auto max-w-3xl text-center">
@@ -117,7 +117,7 @@ const RykaBenefits = ({ city }) => {
                     {benefits.map((item) => (
                         <SwiperSlide key={item.number} className="!h-auto">
 
-                            <div className="group relative flex h-full min-h-[350px] flex-col overflow-hidden rounded-2xl border border-gray-100 bg-white p-5 shadow-[0_8px_35px_rgba(2,109,181,0.07)] transition-all duration-500 hover:-translate-y-2 hover:border-[#026db5] hover:shadow-[0_18px_45px_rgba(2,109,181,0.15)]">
+                            <div className="group relative flex h-full md:min-h-[350px] flex-col overflow-hidden rounded-2xl border border-gray-100 bg-white p-5 shadow-[0_8px_35px_rgba(2,109,181,0.07)] transition-all duration-500 hover:-translate-y-2 hover:border-[#026db5] hover:shadow-[0_18px_45px_rgba(2,109,181,0.15)]">
 
                                 {/* Top Border */}
                                 <div className="absolute left-0 top-0 h-1 w-full bg-[#e2b832] transition-colors duration-300 group-hover:bg-[#026db5]" />

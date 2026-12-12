@@ -75,14 +75,12 @@ export default async function LocationPage({ params }) {
                 }}
             >
                 {/* Background overlay */}
-                <div className="absolute inset-0 bg-white/35" />
+                <div className="absolute inset-0 bg-white/8" />
 
                 <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8">
 
                     <div className="mb-6 flex items-center gap-2 text-sm text-gray-500">
-                        <Link href="/">Home</Link>
-                        <span>/</span>
-                        <span>{city.name}</span>
+                    
                     </div>
 
                     <h1 className="text-4xl font-bold leading-tight text-[#25213A] sm:text-5xl lg:text-6xl">
@@ -92,7 +90,7 @@ export default async function LocationPage({ params }) {
                         </span>
                     </h1>
 
-                    <p className="mt-6 max-w-3xl text-base leading-8 text-gray-600 sm:text-lg">
+                    <p className="mt-6 max-w-3xl text-base md:leading-8 text-black sm:text-lg">
                         {description}
                     </p>
 

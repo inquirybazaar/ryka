@@ -96,7 +96,7 @@ const industries = [
 
 const RykaIndustries = () => {
     return (
-        <section className="relative overflow-hidden bg-[#f7faff] py-12 lg:py-15">
+        <section className="relative overflow-hidden bg-[#f7faff] py-6 md:py-12">
 
             {/* Decorative Background */}
             <div className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-[#026db5]/5 blur-3xl" />
@@ -166,7 +166,7 @@ const RykaIndustries = () => {
                     {industries.map((industry) => (
                         <SwiperSlide key={industry.number} className="!h-auto">
 
-                            <div className="group relative flex h-full min-h-[320px] flex-col overflow-hidden rounded-2xl border border-[#026db5]/10 bg-white p-5 shadow-[0_8px_30px_rgba(2,109,181,0.05)] transition-all duration-500 hover:-translate-y-2 hover:border-[#026db5] hover:shadow-[0_18px_40px_rgba(2,109,181,0.13)]">
+                            <div className="group relative flex h-full md:min-h-[320px] flex-col overflow-hidden rounded-2xl border border-[#026db5]/10 bg-white p-5 shadow-[0_8px_30px_rgba(2,109,181,0.05)] transition-all duration-500 hover:-translate-y-2 hover:border-[#026db5] hover:shadow-[0_18px_40px_rgba(2,109,181,0.13)]">
 
                                 {/* Number */}
                                 <div className="absolute right-5 top-4 text-5xl font-black text-[#026db5]/15 transition-colors duration-300 group-hover:text-[#e2b832]/30">
@@ -205,11 +205,11 @@ const RykaIndustries = () => {
                 </Swiper>
 
                 {/* Slider Navigation */}
-                <div className="flex items-center justify-between">
+                <div className="flex w-full flex-wrap items-center justify-between gap-4">
 
-                    <div className="industry-pagination flex items-center gap-2" />
+                    <div className="industry-pagination flex max-w-full flex-wrap items-center justify-center gap-2" />
 
-                    <div className="flex items-center gap-3">
+                    <div className="ml-auto flex shrink-0 items-center gap-3">
 
                         <button
                             type="button"
