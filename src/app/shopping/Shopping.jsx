@@ -218,7 +218,7 @@ export default function Shopping() {
             </section>
 
             {/* Products Section */}
-            <section className="mx-auto max-w-[1500px] px-3 py-8 sm:py-12 md:px-8">
+            <section className="mx-auto max-w-[1550px] px-3 py-8 sm:py-12 md:px-8">
                 {/* Top Toolbar */}
                 <div className="mb-5 flex flex-col justify-between gap-5 lg:flex-row lg:items-center">
                     <div>
@@ -273,7 +273,7 @@ export default function Shopping() {
                     </div>
                 </div>
 
-                <div className="grid grid-cols-1 gap-8 lg:grid-cols-[270px_1fr]">
+                <div className="grid grid-cols-1 gap-5 lg:grid-cols-[300px_1fr]">
 
                     {/* Desktop Sidebar */}
                     <aside className="hidden h-fit sticky top-25 rounded-2xl border border-gray-200 bg-white p-4 lg:block">
