@@ -107,7 +107,7 @@ export default function ProductPage() {
             : null;
 
     const whatsappMessage = encodeURIComponent(
-        `Hello, I am interested in ${product.productName}. Please share more details and pricing.`
+        `Hello, I am interested in ${product.name}. Please share more details and pricing.`
     );
 
     const [showCheckout, setShowCheckout] = useState(false);
@@ -197,7 +197,7 @@ export default function ProductPage() {
                         <ChevronRight size={14} />
 
                         <span className="font-semibold text-[#E6B62E]">
-                            {product.productName}
+                            {product.name}
                         </span>
                     </div>
 
@@ -207,11 +207,11 @@ export default function ProductPage() {
                         </p>
 
                         <h1 className="text-3xl font-extrabold text-white md:text-5xl">
-                            {product.productName}
+                            {product.name}
                         </h1>
 
                         <p className="mt-3 text-sm leading-7 text-white/80 md:text-base">
-                            {product.fullTitle || product.productName}
+                            {product.fullTitle || product.name}
                         </p>
                     </div>
                 </div>
@@ -226,7 +226,7 @@ export default function ProductPage() {
                             <div className="relative aspect-[4/3] w-full">
                                 <Image
                                     src={activeImage || product.mainImage?.url}
-                                    alt={product.mainImage?.alt || product.productName}
+                                    alt={product.mainImage?.alt || product.name}
                                     fill
                                     priority
                                     sizes="(max-width: 1024px) 100vw, 50vw"
@@ -263,7 +263,7 @@ export default function ProductPage() {
                                     >
                                         <Image
                                             src={image}
-                                            alt={`${product.productName} view ${index + 1}`}
+                                            alt={`${product.name} view ${index + 1}`}
                                             fill
                                             sizes="120px"
                                             className="object-contain p-1"
@@ -297,7 +297,7 @@ export default function ProductPage() {
                         </div>
 
                         <h2 className="mt-2 text-3xl font-extrabold leading-tight text-[#102A43] md:text-4xl">
-                            {product.productName}
+                            {product.name}
                         </h2>
 
                         <div className="my-4 h-px bg-gray-200" />
@@ -359,7 +359,7 @@ export default function ProductPage() {
 
                             <div className="space-y-3">
                                 {[
-                                    ["Product", product.productName],
+                                    ["Product", product.name],
                                     ["Brand", product.brand],
                                     ["Series", product.series],
                                     ["Category", product.categories?.join(", ")],
@@ -391,7 +391,7 @@ export default function ProductPage() {
                                 onClick={() =>
                                     handleWhatsappClick({
                                         source: "Product Detail Page",
-                                        product: product.productName,
+                                        product: product.name,
                                     })
                                 }
                                 className="flex items-center justify-center gap-3 rounded-xl bg-[#25D366] px-5 py-4 font-bold text-white shadow-lg shadow-green-100 transition hover:-translate-y-1 hover:bg-[#1ebe5b]"
@@ -405,7 +405,7 @@ export default function ProductPage() {
                                 onClick={() =>
                                     handleCallClick({
                                         source: "Product Detail Page",
-                                        product: product.productName,
+                                        product: product.name,
                                     })
                                 }
                                 className="flex items-center justify-center gap-3 rounded-xl bg-[#026eb6] px-5 py-4 font-bold text-white shadow-lg shadow-blue-100 transition hover:-translate-y-1 hover:bg-[#102A43]"
@@ -803,13 +803,13 @@ export default function ProductPage() {
                                 </p>
 
                                 <p className="font-bold text-[#102A43]">
-                                    {product.productName}
+                                    {product.name}
                                 </p>
 
                                 <input
                                     type="hidden"
                                     name="product"
-                                    value={product.productName}
+                                    value={product.name}
                                 />
                             </div>
 
@@ -971,7 +971,7 @@ export default function ProductPage() {
                         </h2>
 
                         <p className="mt-3 text-sm leading-6 text-gray-500">
-                            Thank you for your interest in {product.productName}.
+                            Thank you for your interest in {product.name}.
                             Our team will contact you shortly.
                         </p>
 

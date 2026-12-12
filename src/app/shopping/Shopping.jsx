@@ -51,7 +51,7 @@ export default function Shopping() {
 
         if (search.trim()) {
             products = products.filter((product) =>
-                product.productName
+                product.name
                     ?.toLowerCase()
                     .includes(search.toLowerCase())
             );
@@ -59,13 +59,13 @@ export default function Shopping() {
 
         if (sort === "az") {
             products.sort((a, b) =>
-                a.productName.localeCompare(b.productName)
+                a.name.localeCompare(b.name)
             );
         }
 
         if (sort === "za") {
             products.sort((a, b) =>
-                b.productName.localeCompare(a.productName)
+                b.name.localeCompare(a.name)
             );
         }
 
@@ -296,7 +296,7 @@ export default function Shopping() {
                                             <div className="relative aspect-video overflow-hidden">
                                                 <Image
                                                     src={product.mainImage.url}
-                                                    alt={product.mainImage.alt || product.productName}
+                                                    alt={product.mainImage.alt || product.name}
                                                     fill
                                                     sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 33vw"
                                                     className="transition-transform duration-500 group-hover:scale-105"
@@ -322,7 +322,7 @@ export default function Shopping() {
 
                                             <Link href={`/shopping${product.url}`}>
                                                 <h3 className="text-xl font-bold text-black transition-colors group-hover:text-[#026eb6]">
-                                                    {product.productName}
+                                                    {product.name}
                                                 </h3>
                                             </Link>
 

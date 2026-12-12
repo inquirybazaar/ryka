@@ -2,6 +2,7 @@ const productData = [
   {
     id: 1,
     productName: "Sky Hung",
+    name: "Office Cubicle Partition",
     newPrice: 14000,
     oldPrice: 16000,
     fullTitle: "Sky Hung Toilet Cubicles | Floating-Style Washroom Partition",
@@ -97,6 +98,7 @@ const productData = [
   {
     id: 2,
     productName: "Floatex",
+    name: "Restroom Cubicle Partition",
     newPrice: 14000,
     oldPrice: 15500,
     fullTitle: "Floatex Toilet Cubicles | Water-Resistant Toilet Partitions",
@@ -206,6 +208,7 @@ const productData = [
   {
     id: 3,
     productName: "Nexus Evo",
+    name: "Toilet Cubicle Partition",
     newPrice: 13000,
     oldPrice: 15000,
     fullTitle: "Nexus Evo Toilet Cubicles | Sleek Washroom Partitions",
@@ -331,6 +334,7 @@ const productData = [
   {
     id: 4,
     productName: "Nexus Canvas",
+    name: "Modular Toilet Cubicles",
     newPrice: 15000,
     oldPrice: 17000,
     fullTitle: "Nexus Canvas Toilet Cubicles | Durable Partitions by Ryka",
@@ -462,6 +466,7 @@ const productData = [
   {
     id: 5,
     productName: "Nexus Grand",
+    name: "Commercial Restroom Partitions",
     newPrice: 13000,
     oldPrice: 15000,
     fullTitle: "Nexus Grand Toilet Cubicles | Premium Full-Height Partitions",
@@ -594,6 +599,7 @@ const productData = [
   {
     id: 6,
     productName: "Carlton Prime",
+    name: "Public Restroom Cubicle",
     newPrice: 16000,
     oldPrice: 18000,
     fullTitle: "Carlton Prime Toilet Cubicles | Washroom Partitions by Ryka",
@@ -726,6 +732,7 @@ const productData = [
   {
     id: 7,
     productName: "Carlton Pristine",
+    name: "Commercial Toilet Cubicle",
     newPrice: 15000,
     oldPrice: 17000,
     fullTitle: "Carlton Pristine Toilet Cubicles | Ryka Restroom Cubicles",
@@ -822,6 +829,7 @@ const productData = [
   {
     id: 8,
     productName: "Miniput",
+    name: "Kids Washroom Partition",
     newPrice: 17000,
     oldPrice: 18500,
     fullTitle: "Miniput Toilet Cubicles | Compact Partitions by Ryka",
@@ -947,6 +955,7 @@ const productData = [
   {
     id: 9,
     productName: "Lil-Waves",
+    name: "School Toilet Cubicle",
     newPrice: 13500,
     oldPrice: 15000,
     fullTitle: "Lil-Waves Toilet Cubicles | Wavy Kids' Partitions by Ryka",
@@ -1086,6 +1095,7 @@ const productData = [
   {
     id: 10,
     productName: "Lil-Shine",
+    name: "HPL Kids Toilet Cubicle",
     newPrice: 12500,
     oldPrice: 15000,
     fullTitle: "Lil-Shine Toilet Cubicles | Child-Friendly Partitions by Ryka",
@@ -1214,6 +1224,7 @@ const productData = [
   {
     id: 11,
     productName: "Aero Kids",
+    name: "Colourful Kids Cubicles",
     newPrice: 13000,
     oldPrice: 15000,
     fullTitle: "Aero Kids Toilet Cubicles | Colorful Washroom Partitions for Children",
@@ -1335,6 +1346,7 @@ const productData = [
   {
     id: 12,
     productName: "Half Round",
+    name: "HPL Toilet Cubicle Partition",
     newPrice: 12500,
     oldPrice: 15000,
     fullTitle: "Half Round Toilet Cubicles | Sleek Rounded Partition Design",
@@ -1461,6 +1473,7 @@ const productData = [
   {
     id: 13,
     productName: "Slice Cut",
+    name: "Kids Cubicle Partition",
     newPrice: 13000,
     oldPrice: 15000,
     fullTitle: "Slice Cut Toilet Cubicles | Sharp, Modern Partition Design",
@@ -1581,6 +1594,7 @@ const productData = [
   {
     id: 14,
     productName: "Straight",
+    name: "Kids Washroom Partition",
     newPrice: 13500,
     oldPrice: 15000,
     fullTitle: "Straight Toilet Cubicles | Minimal Partition Design by Ryka",
