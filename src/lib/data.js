@@ -2,6 +2,8 @@ const productData = [
   {
     id: 1,
     productName: "Sky Hung",
+    newPrice: 14000,
+    oldPrice: 16000,
     fullTitle: "Sky Hung Toilet Cubicles | Floating-Style Washroom Partition",
     url: "/sky-hung",
     brand: "Ryka Restroom Cubicles",
@@ -92,10 +94,11 @@ const productData = [
 
     categories: ["Public Restroom Partitions"],
   },
-
   {
     id: 2,
     productName: "Floatex",
+    newPrice: 14000,
+    oldPrice: 15500,
     fullTitle: "Floatex Toilet Cubicles | Water-Resistant Toilet Partitions",
     url: "/floatex",
     brand: "Ryka Restroom Cubicles",
@@ -203,6 +206,8 @@ const productData = [
   {
     id: 3,
     productName: "Nexus Evo",
+    newPrice: 13000,
+    oldPrice: 15000,
     fullTitle: "Nexus Evo Toilet Cubicles | Sleek Washroom Partitions",
     url: "/nexus-evo",
     brand: "Ryka Restroom Cubicles",
@@ -326,6 +331,8 @@ const productData = [
   {
     id: 4,
     productName: "Nexus Canvas",
+    newPrice: 15000,
+    oldPrice: 17000,
     fullTitle: "Nexus Canvas Toilet Cubicles | Durable Partitions by Ryka",
     url: "/nexus-canvas",
     brand: "Ryka Restroom Cubicles",
@@ -452,139 +459,11 @@ const productData = [
       "Public Restroom Partitions"
     ]
   },
-  {
-    id: 4,
-    productName: "Nexus Canvas",
-    fullTitle: "Nexus Canvas Toilet Cubicles | Durable Partitions by Ryka",
-    url: "/nexus-canvas",
-    brand: "Ryka Restroom Cubicles",
-    series: "Nexus",
-    description: "Another outstanding product from Ryka is Nexus Canvas. It is made of high pressure compact laminate that is 12 mm thick, providing unparalleled durability and long-term value in addition to being really beautiful. A stainless steel top rail is also included for added durability, strength, and stability. With a sleeker stainless steel box at the bottom for a clean line appearance, this shoe-box variant is an improvement over the typical adjustable foot. The remaining gear, including coat hooks, doorknobs, locks, and hinges, is unquestionably made of stainless steel. An excellent choice for your bathroom!",
-    shortDescription: "Ryka’s Nexus Canvas features 12 mm high-pressure compact laminate, full stainless-steel hardware, a stainless steel top rail, and a sleek shoe-box base—delivering superior durability and a clean modern look.",
-
-    mainImage: {
-      url: "/product/imgi_10_Nexus-Canvas-1.webp",
-      alt: "Toilet Cubicles Partition, Nexus Canvas",
-      width: 1920,
-      height: 1000
-    },
-    hardwareAndAccessories: [
-      {
-        name: "Stainless Steel U-Channel",
-        material: "Stainless Steel (SS)",
-        image: "/product/2-4.webp"
-      },
-      {
-        name: "Stainless Steel Privacy Thumb-Turn with Indicator",
-        material: "Stainless Steel (SS)",
-        image: "/product/ss-privacy-thumb-turn-indicator.webp"
-      },
-      {
-        name: "Stainless Steel Shoebox",
-        material: "Stainless Steel (SS)",
-        image: "/product/ss-shoebox-canvas.webp"
-      },
-      {
-        name: "Stainless Steel Top Rail",
-        material: "Stainless Steel (SS)",
-        image: "/product/ss-top-rail.webp"
-      },
-      {
-        name: "Stainless Steel Door Stopper Channel",
-        material: "Stainless Steel (SS)",
-        image: "/product/4-4.webp"
-      },
-      {
-        name: "Stainless Steel Door Knob",
-        material: "Stainless Steel (SS)",
-        image: "/product/9-1.webp"
-      },
-      {
-        name: "Noise Deafening Tape",
-        material: "Tape / Rubber",
-        image: "/product/noise-deafening-tape.webp"
-      },
-      {
-        name: "SS Coat Hook Cum Door Stopper",
-        material: "Stainless Steel (SS)",
-        image: "/product/10-1.webp"
-      },
-      {
-        name: "Stainless Steel Screws & Wall Plug",
-        material: "Stainless Steel (SS)",
-        image: "/product/12-1.webp"
-      },
-      {
-        name: "Stainless Steel Hinges",
-        material: "Stainless Steel (SS)",
-        image: "/product/6-4.webp"
-      },
-      {
-        name: "Floor Anchor SS",
-        material: "Stainless Steel (SS)",
-        image: "/product/ss-floor-anchor.webp"
-      }
-    ],
-    dimensions: {
-      unit: "mm",
-      specifications: [
-        {
-          specification: "Width of Cubicle",
-          measurement: "1000"
-        },
-        {
-          specification: "Width of Cubicle (Physically Challenged)",
-          measurement: "1500"
-        },
-        {
-          specification: "Depth of Cubicle",
-          measurement: "1500"
-        },
-        {
-          specification: "Depth of Cubicle (Physically Challenged)",
-          measurement: "1750"
-        },
-        {
-          specification: "Width of Door",
-          measurement: "600"
-        },
-        {
-          specification: "Width of Door (Physically Challenged)",
-          measurement: "900"
-        },
-        {
-          specification: "Height of Door",
-          measurement: "1665"
-        },
-        {
-          specification: "Ground Clearance",
-          measurement: "110"
-        },
-        {
-          specification: "Height of Entire Cubicle",
-          measurement: "1840"
-        }
-      ],
-      drawings: [
-        {
-          name: "Front View & Top View Dimension Drawing",
-          image: "/product/Graf.webp",
-        },
-        {
-          name: "Top View Detail",
-          image:
-            "/graphs-1024x683.webp",
-        },
-      ],
-    },
-    categories: [
-      "Public Restroom Partitions"
-    ]
-  },
-
   {
     id: 5,
     productName: "Nexus Grand",
+    newPrice: 13000,
+    oldPrice: 15000,
     fullTitle: "Nexus Grand Toilet Cubicles | Premium Full-Height Partitions",
     url: "/nexus-grand",
     brand: "Ryka Restroom Cubicles",
@@ -715,6 +594,8 @@ const productData = [
   {
     id: 6,
     productName: "Carlton Prime",
+    newPrice: 16000,
+    oldPrice: 18000,
     fullTitle: "Carlton Prime Toilet Cubicles | Washroom Partitions by Ryka",
     url: "/carlton-prime",
     brand: "Ryka Restroom Cubicles",
@@ -845,6 +726,8 @@ const productData = [
   {
     id: 7,
     productName: "Carlton Pristine",
+    newPrice: 15000,
+    oldPrice: 17000,
     fullTitle: "Carlton Pristine Toilet Cubicles | Ryka Restroom Cubicles",
     url: "/carlton-pristine",
     brand: "Ryka Restroom Cubicles",
@@ -936,10 +819,11 @@ const productData = [
       "Public Restroom Partitions"
     ]
   },
-
   {
     id: 8,
     productName: "Miniput",
+    newPrice: 17000,
+    oldPrice: 18500,
     fullTitle: "Miniput Toilet Cubicles | Compact Partitions by Ryka",
     url: "/miniput",
     brand: "Ryka Restroom Cubicles",
@@ -1060,10 +944,11 @@ const productData = [
       "Kids Restroom Partitions"
     ]
   },
-
   {
     id: 9,
     productName: "Lil-Waves",
+    newPrice: 13500,
+    oldPrice: 15000,
     fullTitle: "Lil-Waves Toilet Cubicles | Wavy Kids' Partitions by Ryka",
     url: "/lil-waves",
     brand: "Ryka Restroom Cubicles",
@@ -1198,10 +1083,11 @@ const productData = [
       "Kids Restroom Partitions"
     ]
   },
-
   {
     id: 10,
     productName: "Lil-Shine",
+    newPrice: 12500,
+    oldPrice: 15000,
     fullTitle: "Lil-Shine Toilet Cubicles | Child-Friendly Partitions by Ryka",
     url: "/lil-shine",
     brand: "Ryka Restroom Cubicles",
@@ -1325,10 +1211,11 @@ const productData = [
       "Kids Restroom Partitions"
     ]
   },
-
   {
     id: 11,
     productName: "Aero Kids",
+    newPrice: 13000,
+    oldPrice: 15000,
     fullTitle: "Aero Kids Toilet Cubicles | Colorful Washroom Partitions for Children",
     url: "/aero-kids",
     brand: "Ryka Restroom Cubicles",
@@ -1445,11 +1332,11 @@ const productData = [
       "Kids Restroom Partitions"
     ]
   },
-
-
   {
     id: 12,
     productName: "Half Round",
+    newPrice: 12500,
+    oldPrice: 15000,
     fullTitle: "Half Round Toilet Cubicles | Sleek Rounded Partition Design",
     url: "/half-round",
     brand: "Ryka Restroom Cubicles",
@@ -1571,10 +1458,11 @@ const productData = [
       "Kids Restroom Partitions"
     ]
   },
-
   {
     id: 13,
     productName: "Slice Cut",
+    newPrice: 13000,
+    oldPrice: 15000,
     fullTitle: "Slice Cut Toilet Cubicles | Sharp, Modern Partition Design",
     url: "/slice-cut",
     brand: "Ryka Restroom Cubicles",
@@ -1690,10 +1578,11 @@ const productData = [
       "Kids Restroom Partitions"
     ]
   },
-
   {
     id: 14,
     productName: "Straight",
+    newPrice: 13500,
+    oldPrice: 15000,
     fullTitle: "Straight Toilet Cubicles | Minimal Partition Design by Ryka",
     url: "/straight",
     brand: "Ryka Restroom Cubicles",
@@ -1809,7 +1698,6 @@ const productData = [
       "Kids Restroom Partitions"
     ]
   }
-
 ];
 
 // Export for Node.js / CommonJS
