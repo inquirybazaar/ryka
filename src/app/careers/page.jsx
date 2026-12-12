@@ -59,7 +59,7 @@ export default function Career() {
         payload
       );
 
-      console.log("Response:", data);
+      
       alert("Application submitted successfully!");
 
       // Reset form

@@ -40,7 +40,7 @@ const getShadeImage = (shade) => {
     .toLowerCase()
     .trim()
     .replace(/\s+/g, "-");
-  console.log(imageName)
+
 
   return `/variant2/${imageName}.jpeg`;
 };

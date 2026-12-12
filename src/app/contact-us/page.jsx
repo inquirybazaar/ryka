@@ -96,7 +96,7 @@ export default function ContactUs() {
         formData
       );
 
-      console.log(data);
+   
       form.reset();
       setShowSuccess(true);
     } catch (error) {

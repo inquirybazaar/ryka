@@ -203,7 +203,7 @@ export default function Page() {
         formData
       );
 
-      console.log(data);
+      
       form.reset();
       setShowSuccess(true);
     } catch (error) {

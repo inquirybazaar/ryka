@@ -165,7 +165,6 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
     urinalsProduct,
   ];
 
-  console.log(products)
 
   const [current, setCurrent] = useState(0);
   const [productStart, setProductStart] = useState(0);
@@ -444,7 +443,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                 {products.map((product, index) => {
                   const details = getProductDetails(product);
 
-                  console.log(details)
+                 
                   const productKey = `${product.name}-${index}`;
                   const isHovered = hoveredProduct === productKey;
 

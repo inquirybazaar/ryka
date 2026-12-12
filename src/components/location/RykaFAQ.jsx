@@ -108,7 +108,7 @@ const RykaFAQ = ({ city }) => {
                 formData
             );
 
-            console.log(data);
+        
 
             form.reset();
             setShowSuccess(true);
