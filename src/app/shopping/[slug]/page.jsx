@@ -595,6 +595,135 @@ export default function ProductPage() {
                 </section>
             )}
 
+            <div className="mb-8 bg-[#ededef] rounded-xl max-w-[1400px] mx-auto px-2">
+                <form
+                    onSubmit={handleSubmit}
+                    className="grid grid-cols-1 gap-3 p-3 sm:grid-cols-2 lg:grid-cols-5 lg:items-end sm:p-5"
+                >
+                    {/* Name */}
+                    <div>
+                        <label className="mb-2 block text-sm font-bold text-gray-700">
+                            Full Name <span className="text-red-500">*</span>
+                        </label>
+
+                        <div className="relative">
+                            <User size={18} className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" />
+
+                            <input
+                                type="text"
+                                name="name"
+                                placeholder="Enter full name"
+                                required
+                                minLength={2}
+                                maxLength={80}
+                                autoComplete="name"
+                                className="w-full rounded-xl border border-gray-200 bg-gray-50 py-3.5 pl-10 pr-3 text-sm outline-none transition focus:border-[#026eb6] focus:bg-white focus:ring-2 focus:ring-blue-100"
+                            />
+                        </div>
+                    </div>
+
+                    {/* Email */}
+                    <div>
+                        <label className="mb-2 block text-sm font-bold text-gray-700">
+                            Email Address <span className="text-red-500">*</span>
+                        </label>
+
+                        <div className="relative">
+                            <Mail size={18} className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" />
+
+                            <input
+                                type="email"
+                                name="email"
+                                placeholder="Enter email address"
+                                required
+                                maxLength={254}
+                                autoComplete="email"
+                                className="w-full rounded-xl border border-gray-200 bg-gray-50 py-3.5 pl-10 pr-3 text-sm outline-none transition focus:border-[#026eb6] focus:bg-white focus:ring-2 focus:ring-blue-100"
+                            />
+                        </div>
+                    </div>
+
+                    {/* Phone */}
+                    <div>
+                        <label className="mb-2 block text-sm font-bold text-gray-700">
+                            Contact Number <span className="text-red-500">*</span>
+                        </label>
+
+                        <div className="relative">
+                            <Phone size={18} className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" />
+
+                            <span className="absolute left-10 top-1/2 -translate-y-1/2 border-r border-gray-200 pr-2 text-sm font-semibold text-gray-500">
+                                +91
+                            </span>
+
+                            <input
+                                type="tel"
+                                name="phone"
+                                placeholder="10-digit number"
+                                required
+                                inputMode="numeric"
+                                autoComplete="tel-national"
+                                maxLength={10}
+                                onChange={(e) => {
+                                    e.target.value = e.target.value.replace(/\D/g, "").slice(0, 10);
+                                    setPhoneError("");
+                                }}
+                                className="w-full rounded-xl border border-gray-200 bg-gray-50 py-3.5 pl-[4.5rem] pr-3 text-sm outline-none transition focus:border-[#026eb6] focus:bg-white focus:ring-2 focus:ring-blue-100"
+                            />
+                        </div>
+
+                        {phoneError && (
+                            <p className="mt-1 text-xs font-medium text-red-500">
+                                {phoneError}
+                            </p>
+                        )}
+                    </div>
+
+                    {/* Place */}
+                    <div>
+                        <label className="mb-2 block text-sm font-bold text-gray-700">
+                            City / Place <span className="text-red-500">*</span>
+                        </label>
+
+                        <div className="relative">
+                            <MapPin size={18} className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" />
+
+                            <input
+                                type="text"
+                                name="place"
+                                placeholder="Enter your city"
+                                required
+                                minLength={2}
+                                maxLength={100}
+                                autoComplete="address-level2"
+                                className="w-full rounded-xl border border-gray-200 bg-gray-50 py-3.5 pl-10 pr-3 text-sm outline-none transition focus:border-[#026eb6] focus:bg-white focus:ring-2 focus:ring-blue-100"
+                            />
+                        </div>
+                    </div>
+
+                    {/* Submit */}
+                    <div>
+                        <button
+                            type="submit"
+                            disabled={loading}
+                            className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#026eb6] px-4 py-3.5 font-bold text-white shadow-lg shadow-blue-900/15 transition-all hover:bg-[#102A43] disabled:cursor-not-allowed disabled:opacity-60"
+                        >
+                            {loading ? (
+                                <>
+                                    <Loader2 size={19} className="animate-spin" />
+                                    Submitting...
+                                </>
+                            ) : (
+                                <>
+                                    Submit Enquiry
+                                    <ShoppingBag size={18} />
+                                </>
+                            )}
+                        </button>
+                    </div>
+                </form>
+            </div>
+
             {/* Image Preview Modal */}
             {previewImage && (
                 <div
