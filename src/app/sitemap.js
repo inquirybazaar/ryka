@@ -23,6 +23,8 @@ export default async function sitemap() {
     { path: "/gallery", changeFrequency: "monthly", priority: 0.7 },
     { path: "/luxe-partition-systems", changeFrequency: "monthly", priority: 0.8 },
     { path: "/privacy-policy", changeFrequency: "yearly", priority: 0.3 },
+    { path: "/shipping-policy", changeFrequency: "yearly", priority: 0.3 },
+    { path: "/refund-and-return-policy", changeFrequency: "yearly", priority: 0.3 },
     { path: "/public-restroom-partitions", changeFrequency: "weekly", priority: 0.9 },
     { path: "/kids-restrooms-partitions", changeFrequency: "weekly", priority: 0.8 },
     { path: "/solutions", changeFrequency: "monthly", priority: 0.8 },

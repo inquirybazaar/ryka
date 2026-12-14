@@ -25,6 +25,8 @@ const categories = [
 const legal = [
   { name: "Privacy Policy", href: "/privacy-policy" },
   { name: "Terms & Conditions", href: "/terms-and-conditions" },
+  { name: "Shipping Policy", href: "/shipping-policy" },
+  { name: "Refund and Return Policy", href: "/refund-and-return-policy" },
 ];
 
 const socials = [
