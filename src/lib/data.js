@@ -99,8 +99,8 @@ const productData = [
     id: 2,
     productName: "Floatex",
     name: "Restroom Cubicle Partition",
-    newPrice: 14000,
-    oldPrice: 15500,
+    newPrice: 11500,
+    oldPrice: 14000,
     fullTitle: "Floatex Toilet Cubicles | Water-Resistant Toilet Partitions",
     url: "/floatex",
     brand: "Ryka Restroom Cubicles",
@@ -1711,7 +1711,231 @@ const productData = [
     categories: [
       "Kids Restroom Partitions"
     ]
-  }
+  },
+  {
+    id: 15,
+    productName: "Ryka Luxor",
+    name: "Luxury Toilet Cubicle Partition",
+    newPrice: 20000,
+    oldPrice: 22000,
+    fullTitle: "Ryka Luxor Toilet Cubicles | Premium Golden Luxury Washroom Partitions",
+    url: "/ryka-luxor",
+    brand: "Ryka Restroom Cubicles",
+    series: "Luxor",
+    hardware: "Golden Stainless Steel",
+    description:
+      "RYKA LUXOR by Luxe Partition Systems redefines luxury in contemporary restroom design. Designed for premium commercial and hospitality environments, these elegant toilet cubicles combine sophisticated golden metallic accents, sleek finishes, and durable moisture-resistant materials. Featuring premium hardware and carefully crafted detailing, Luxor delivers an exceptional balance of privacy, aesthetics, and long-lasting performance. An ideal solution for five-star hotels, luxury resorts, premium corporate offices, fine dining restaurants, and high-end shopping malls.",
+    shortDescription:
+      "RYKA LUXOR features premium golden metallic hardware, elegant finishes, and durable restroom partitions. Designed for luxury hotels, resorts, premium offices, restaurants, and upscale commercial spaces.",
+
+    application: "Luxury Commercial Restrooms",
+
+    mainImage: {
+      url: "/golder-cubicles.webp",
+      alt: "RYKA LUXOR Premium Golden Toilet Cubicle Partitions",
+      width: 1920,
+      height: 1000,
+    },
+
+    hardwareAndAccessories: [
+      {
+        name: "Stainless Steel U-Channel",
+        material: "Stainless Steel",
+        image: "/golden-1.webp",
+      },
+      {
+        name: "Stainless Steel Privacy Thumb-Turn with Indicator",
+        material: "Stainless Steel",
+        image: "/golden-2.webp",
+      },
+      {
+        name: "Stainless Steel Adjustable Foot",
+        material: "Stainless Steel",
+        image: "/golden-3.webp",
+      },
+      {
+        name: "Stainless Steel Door Stopper Channel",
+        material: "Stainless Steel",
+        image: "/golden-4.webp",
+      },
+      {
+        name: "Stainless Steel Door Knob",
+        material: "Stainless Steel",
+        image: "/golden-5.webp",
+      },
+      {
+        name: "Golden Coat Hook",
+        material: "Golden Finish",
+        image: "/golden-6.webp",
+      },
+      {
+        name: "Stainless Steel Top Rail",
+        material: "Stainless Steel",
+        image: "/golden-7.webp",
+      },
+      {
+        name: "Screws & Wall Plug",
+        material: "Stainless Steel / Standard",
+        image: "/golden-9.webp",
+      },
+      {
+        name: "Noise Deafening Rubber",
+        material: "Rubber",
+        image: "/golden-8.webp",
+      },
+      {
+        name: "Stainless Steel Hinges",
+        material: "Stainless Steel",
+        image: "/golden-11.webp",
+      },
+      {
+        name: "Golden Shoebox",
+        material: "Golden Finish",
+        image: "/golden-10.webp",
+      },
+    ],
+
+    dimensions: {
+      unit: "mm",
+      specifications: [
+        { specification: "Width of Cubicle", measurement: "1000" },
+        { specification: "Width of Cubicle (Physically Challenged)", measurement: "1500" },
+        { specification: "Depth of Cubicle", measurement: "1500" },
+        { specification: "Depth of Cubicle (Physically Challenged)", measurement: "1750" },
+        { specification: "Height of Entire Cubicle", measurement: "1980" },
+        { specification: "Width of Door", measurement: "600" },
+        { specification: "Width of Door (Physically Challenged)", measurement: "900" },
+        { specification: "Height of Door", measurement: "1765" },
+        { specification: "Ground Clearance", measurement: "150" },
+      ],
+
+      drawings: [
+        {
+          name: "Front View & Top View Dimension Drawing",
+          image: "/Graf.webp",
+        },
+        {
+          name: "Top View Detail",
+          image: "/graphs-1024x683.webp",
+        },
+      ],
+    },
+
+    categories: ["Luxury Restroom Partitions"],
+  },
+  {
+    id: 16,
+    productName: "Ryka Luxor Elite",
+    name: "Premium Luxury Cubicles",
+    newPrice: 20000,
+    oldPrice: 22000,
+    fullTitle: "Ryka Luxor Elite Toilet Cubicles | Luxury Washroom Partitions",
+    url: "/ryka-luxor-elite",
+    brand: "Ryka Restroom Cubicles",
+    series: "Luxor Elite",
+    hardware: "Premium Golden Stainless Steel",
+
+    description:
+      "RYKA LUXOR Elite is a premium restroom partition solution designed for sophisticated architectural and hospitality environments. Combining luxurious finishes, elegant golden detailing, and high-quality accessories, these cubicles create a refined washroom experience. Engineered for durability, privacy, and everyday functionality, Luxor Elite is an excellent choice for five-star hotels, luxury resorts, premium restaurants, corporate offices, banquet halls, and upscale shopping malls.",
+
+    shortDescription:
+      "RYKA LUXOR Elite combines luxurious golden detailing, premium hardware, and elegant restroom partition designs. An ideal choice for five-star hotels, resorts, luxury restaurants, and high-end commercial interiors.",
+
+    application: "Premium Luxury Restrooms",
+
+    mainImage: {
+      url: "/luxor2.webp",
+      alt: "RYKA LUXOR Elite Premium Luxury Restroom Cubicles",
+      width: 1920,
+      height: 1000,
+    },
+
+    hardwareAndAccessories: [
+      {
+        name: "Stainless Steel U-Channel",
+        material: "Stainless Steel",
+        image: "/golden-1.webp",
+      },
+      {
+        name: "Stainless Steel Privacy Thumb-Turn with Indicator",
+        material: "Stainless Steel",
+        image: "/golden-2.webp",
+      },
+      {
+        name: "Stainless Steel Adjustable Foot",
+        material: "Stainless Steel",
+        image: "/golden-3.webp",
+      },
+      {
+        name: "Stainless Steel Door Stopper Channel",
+        material: "Stainless Steel",
+        image: "/golden-4.webp",
+      },
+      {
+        name: "Stainless Steel Door Knob",
+        material: "Stainless Steel",
+        image: "/golden-5.webp",
+      },
+      {
+        name: "Golden Coat Hook",
+        material: "Golden Finish",
+        image: "/golden-6.webp",
+      },
+      {
+        name: "Stainless Steel Top Rail",
+        material: "Stainless Steel",
+        image: "/golden-7.webp",
+      },
+      {
+        name: "Noise Deafening Rubber",
+        material: "Rubber",
+        image: "/golden-8.webp",
+      },
+      {
+        name: "Screws & Wall Plug",
+        material: "Stainless Steel / Standard",
+        image: "/golden-9.webp",
+      },
+      {
+        name: "Golden Shoebox",
+        material: "Golden Finish",
+        image: "/golden-10.webp",
+      },
+      {
+        name: "Stainless Steel Hinges",
+        material: "Stainless Steel",
+        image: "/golden-11.webp",
+      },
+    ],
+
+    dimensions: {
+      unit: "mm",
+      specifications: [
+        { specification: "Width of Cubicle", measurement: "1000" },
+        { specification: "Width of Cubicle (Physically Challenged)", measurement: "1500" },
+        { specification: "Depth of Cubicle", measurement: "1500" },
+        { specification: "Depth of Cubicle (Physically Challenged)", measurement: "1750" },
+        { specification: "Height of Entire Cubicle", measurement: "1980" },
+        { specification: "Width of Door", measurement: "600" },
+        { specification: "Width of Door (Physically Challenged)", measurement: "900" },
+        { specification: "Height of Door", measurement: "1765" },
+        { specification: "Ground Clearance", measurement: "150" },
+      ],
+
+      drawings: [
+        {
+          name: "Front View & Top View Dimension Drawing",
+          image: "/Graf.webp",
+        },
+        {
+          name: "Top View Detail",
+          image: "/graphs-1024x683.webp",
+        },
+      ],
+    },
+
+    categories: ["Luxury Restroom Partitions"],
+  },
 ];
 
 // Export for Node.js / CommonJS
