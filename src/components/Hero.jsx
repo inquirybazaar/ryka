@@ -166,6 +166,20 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
   ];
 
 
+  const [videoSrc, setVideoSrc] = useState(null);
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia("(max-width: 767px)");
+    const updateVideo = () => {
+      setVideoSrc(mediaQuery.matches
+        ? "/mob-vid.mp4"
+        : "/WhatsApp Video 2026-12-10 at 5.57.49 PM.mp4");
+    };
+    updateVideo();
+    mediaQuery.addEventListener("change", updateVideo);
+    return () => mediaQuery.removeEventListener("change", updateVideo);
+  }, []);
+
   const [current, setCurrent] = useState(0);
   const [productStart, setProductStart] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
@@ -238,7 +252,7 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
 
       <div className="relative z-10 mx-auto flex min-h- max-w-[1800px] flex-col pb-0 pt-0 lg:h-full lg:min-h-0 lg:pb-5 px-0">
         <div className="grid flex-none grid-cols-1 items-start gap-5">
-          <div className="relative h-[30vh] sm:mt-0 mt-22 md:h-screen overflow-hidden border border-white/50 bg-[#07111d] shadow-2xl">
+          <div className="relative aspect-square sm:mt-0 mt-22 md:aspect-auto md:h-screen overflow-hidden border border-white/50 bg-[#07111d] shadow-2xl">
             <div className="absolute inset-0">
 
               {/* <AnimatePresence mode="wait" initial={false}>
@@ -251,23 +265,20 @@ export default function Hero({ defaultProducts: suppliedProducts }) {
                   className="absolute inset-0"
                 >
                   {current === 0 ? ( */}
-              <video
-                src="/WhatsApp Video 2026-12-10 at 5.57.49 PM.mp4"
-                autoPlay
-                muted
-                loop
-                playsInline
-                preload="auto"
-                controls={false}
-                onError={(e) => {
-                  console.error(
-                    "Video loading error:",
-                    e.currentTarget.error
-                  );
-                }}
-                className="absolute inset-0 h-full w-full object-cover object-bottom"
-                style={{ objectPosition: "50% 60%" }}
-              />
+              {videoSrc && (
+                <video
+                  key={videoSrc}
+                  src={videoSrc}
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  preload="auto"
+                  controls={false}
+                  className="absolute inset-0 h-full w-full object-cover object-center md:object-bottom"
+                  onError={() => console.error("Hero video failed to load")}
+                />
+              )}
 
               {/* <img src="/logo.webp" alt="logo" className="absolute h-15 w-auto bottom-12 right-14" /> */}
               {/* ) : (
