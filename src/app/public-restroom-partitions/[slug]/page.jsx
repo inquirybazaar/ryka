@@ -215,6 +215,8 @@ export default function Page() {
   };
 
   return (
+    <>
+    <h1 className="hidden">{product.hiddenh1}</h1>
     <main className="min-h-screen bg-white text-gray-900 antialiased">
       {/* ============ SUCCESS POPUP ============ */}
 
@@ -578,5 +580,6 @@ export default function Page() {
         </div>
       </section>
     </main>
+    </>
   );
 }
