@@ -223,9 +223,9 @@ export default function page() {
         <div className="absolute inset-0 bg-white/85" />
 
         <div className="relative z-10 mx-auto max-w-7xl text-center">
-          <h2 className="mb-3 text-3xl font-semibold text-black md:text-5xl">
+          <h1 className="mb-3 text-3xl font-semibold text-black md:text-5xl">
             Urinals Partitions
-          </h2>
+          </h1>
 
           <p className="mx-auto max-w-7xl text-[14px] leading-[1.8] text-gray-600 md:text-[16px]">
             Our urinal partitions are designed to enhance privacy, promote

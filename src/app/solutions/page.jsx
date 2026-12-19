@@ -22,6 +22,8 @@ export const metadata = {
 
 export default function ProductsPage() {
   return (
+   <>
+   <h1 className="hidden">Toilet Cubicle & Washroom Partition Solutions</h1>
     <section className="relative w-full overflow-hidden bg-[#e8e4d0] pb-16 pt-32 md:pb-24 md:pt-40">
       <FlowerBackdrop />
 
@@ -58,6 +60,7 @@ export default function ProductsPage() {
         </div>
       </div>
     </section>
+   </>
   );
 }
 

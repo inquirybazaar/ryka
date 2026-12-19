@@ -105,6 +105,7 @@ const features = [
 export default function WhyChooseUs() {
   return (
     <>
+    <h1 className="hidden">Why Choose Ryka Restroom Cubicles</h1>
     <section className="relative overflow-hidden bg-[#dfc98d] px-5 md:px-[5.5%] py-10 md:py-12 min-h-[650px]">
 
 <FlowerBackdrop/>

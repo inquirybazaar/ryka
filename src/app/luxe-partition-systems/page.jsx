@@ -160,6 +160,7 @@ export default function HeroSlider() {
 
   return (
     <>
+    <h1 className="hidden">Luxe Partition Systems</h1>
 
       {/* ============ SUCCESS POPUP ============ */}
       {showSuccess && (

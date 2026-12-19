@@ -105,7 +105,7 @@ export default function ColorFinished() {
 
         <div className="relative z-10 mx-auto max-w-[1250px]">
 <h1 className="color-heading text-center text-[36px] font-bold leading-tight tracking-tight text-black sm:text-[46px] md:text-[56px] lg:text-[64px]">
-  {"Color & Finished".split("").map((letter, index) => (
+  {"Colors & Finishes".split("").map((letter, index) => (
     <span
       key={index}
       className="color-letter"

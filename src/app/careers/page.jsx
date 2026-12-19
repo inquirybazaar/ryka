@@ -81,6 +81,8 @@ export default function Career() {
   };
 
   return (
+    <>
+    <h1 className="hidden">Careers at Ryka Restroom Cubicles</h1>
     <main className="w-full overflow-hidden bg-white text-[#102b55]">
       {/* Hero */}
       <section className="relative w-full bg-[#d4edda] pt-24 pb-5 md:pt-28 md:pb-10 sm:py-28 px-5 overflow-hidden">
@@ -237,5 +239,6 @@ export default function Career() {
         </div>
       </section>
     </main>
+    </>
   );
 }

@@ -138,6 +138,8 @@ function ProductCategory({ category }) {
 
 export default function PublicRestroomProducts() {
   return (
+    <>
+    <h1 className="hidden">Public Restroom Partitions</h1>
     <section className="relative w-full overflow-hidden bg-[#f5f6fa] py-6 md:py-24">
       <FlowerBackdrop />
 
@@ -177,5 +179,6 @@ export default function PublicRestroomProducts() {
         </div>
       </div>
     </section>
+    </>
   );
 }

@@ -43,6 +43,7 @@ const heroProducts = getAllProducts().map((product) => ({
 export default function Home() {
   return (
     <>
+    <h1 className="hidden">Toilet Cubicle Partitions Manufacturer in India</h1>
       <Hero defaultProducts={heroProducts} />
       <Counter />
       <ClienteleMarquee />
