@@ -3,7 +3,7 @@ import LegalPage from "@/components/LegalPage";
 export const metadata = {
   title: "Privacy Policy | Ryka Restroom Cubicles",
   description:
-    "How Ryka Restroom Cubicles collects, uses, stores and protects your personal information.",
+    "Read how Ryka Restroom Cubicles collects, uses, stores and protects your personal information when you use our website or contact us.",
   alternates: { canonical: "/privacy-policy" },
 };
 

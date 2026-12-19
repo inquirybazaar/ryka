@@ -3,8 +3,9 @@ import BlogPage from "@/components/BlogPage"
 export const revalidate = 60
 
 export const metadata = {
-  title: "Blogs | Ryka Restroom Cubicles",
-  description: "Insights on toilet cubicle partitions, washroom design and restroom solutions.",
+  title: "Toilet Cubicle Partition Blog: Guides & Design Ideas | Ryka",
+  description:
+    "Read expert guides on toilet cubicle partitions, materials, washroom design, hygiene and installation from the team at Ryka Restroom Cubicles.",
   alternates: { canonical: "/blogs" },
 }
 

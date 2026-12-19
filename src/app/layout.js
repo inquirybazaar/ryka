@@ -16,9 +16,9 @@ const titillium = Titillium_Web({
 });
 
 export const metadata = {
-  title: "Toilet Cubicles Partitions | Washroom Partitions in India | Ryka",
+  title: "Toilet Cubicle Partitions in India | Ryka Restroom Cubicles",
   description:
-    "Ryka Restroom Cubicles - Trusted Toilet Cubicles Partition Manufacturer in India. Premium public restroom partitions, luxe systems & kids restroom solutions.",
+    "Ryka Restroom Cubicles is a toilet cubicle partition manufacturer in India. Explore public, luxe, kids and urinal partitions. Request a quote today.",
   metadataBase: new URL("https://toiletcubiclespartition.com"),
   alternates: { canonical: "/" },
 };

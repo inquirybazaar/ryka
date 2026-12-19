@@ -3,6 +3,7 @@ import React from "react";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import cities from "@/lib/city";
+import seo from "@/lib/seo";
 import About from "@/components/location/About";
 import ShadeSelector from "@/components/ShadeSelector";
 import ToiletCubicle from "@/components/location/ToiletCubicle";
@@ -37,9 +38,13 @@ export async function generateMetadata({ params }) {
 
     if (!city) return {};
 
-    const title = `Toilet Cubicle in ${city.name} | Ryka Restroom Cubicles`;
+    const meta = seo[`/${city.href.split("/").filter(Boolean)[0]}`];
 
-    const description = `Trusted Toilet Cubicle in ${city.name}, offering durable, stylish, and moisture-resistant restroom partitions for commercial, industrial, and institutional spaces. Get high-quality designs with professional installation at the best prices.`;
+    const title = meta?.title || `Toilet Cubicle in ${city.name} | Ryka Restroom Cubicles`;
+
+    const description =
+        meta?.description ||
+        `Ryka Restroom Cubicles offers durable, stylish toilet cubicle partitions in ${city.name} for offices, schools and factories. Get a quote today.`;
 
     return {
         title,

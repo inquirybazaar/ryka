@@ -3,7 +3,7 @@ import LegalPage from "@/components/LegalPage";
 export const metadata = {
   title: "Terms and Conditions | Ryka Restroom Cubicles",
   description:
-    "The terms and conditions that apply when you use the Ryka Restroom Cubicles website.",
+    "Read the terms and conditions that apply when you use the Ryka Restroom Cubicles website, request quotes or purchase our toilet cubicle products.",
   alternates: { canonical: "/terms-and-conditions" },
 };
 
