@@ -17,7 +17,7 @@ export default async function sitemap() {
     { path: "/about-us", changeFrequency: "monthly", priority: 0.8 },
     { path: "/blogs", changeFrequency: "daily", priority: 0.8 },
     { path: "/careers", changeFrequency: "monthly", priority: 0.6 },
-    { path: "/clientele", changeFrequency: "monthly", priority: 0.7 },
+    { path: "/clients", changeFrequency: "monthly", priority: 0.7 },
     { path: "/colors-finished", changeFrequency: "monthly", priority: 0.7 },
     { path: "/contact-us", changeFrequency: "monthly", priority: 0.8 },
     { path: "/gallery", changeFrequency: "monthly", priority: 0.7 },

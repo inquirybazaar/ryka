@@ -9,7 +9,7 @@ const pages = [
   { name: "Blogs", href: "/blogs" },
   { name: "About Us", href: "/about-us" },
   { name: "Why Choose Us", href: "/why-choose-us" },
-  { name: "Our Clientele", href: "/clientele" },
+  { name: "Our Clients", href: "/clients" },
   { name: "Careers", href: "/careers" },
   { name: "Gallery", href: "/gallery" },
 ];
@@ -57,9 +57,9 @@ export default function Footer() {
       {/* Background Watermark */}
       <div className="absolute inset-0 pointer-events-none select-none flex items-center justify-center overflow-hidden">
         <div className="text-center opacity-[0.19] whitespace-nowrap">
-          <h1 className="text-[130px] sm:text-[190px] lg:text-[290px] font-black leading-[0.8] tracking-[-12px]">
+          <h3 className="text-[130px] sm:text-[190px] lg:text-[290px] font-black leading-[0.8] tracking-[-12px]">
             RYKA
-          </h1>
+          </h3>
           <p className="text-[32px] sm:text-[45px] lg:text-[65px] font-semibold tracking-[3px]">
             RESTROOM CUBICLES
           </p>

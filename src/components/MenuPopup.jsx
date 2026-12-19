@@ -20,7 +20,7 @@ const navigation = [
   { name: "Contacts", href: "/contact-us" },
   { name: "Why Choose Us", href: "/why-choose-us" },
   // { name: "Latest Creations", href: "/latest-creations" },
-  { name: "Clientele", href: "/clientele" },
+  { name: "Clients", href: "/clients" },
   { name: "Careers", href: "/careers" },
 ];
 

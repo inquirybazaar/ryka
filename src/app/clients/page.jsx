@@ -15,7 +15,7 @@ export default function Clientele() {
         </span>
 
         <h1 className="text-4xl md:text-6xl font-bold text-[#171717] mt-3">
-          Our Prestigious Client
+          Our Prestigious Clients
         </h1>
 
         <span className="block w-16 h-[2px] bg-[#c6a95e] mx-auto mt-5" />
